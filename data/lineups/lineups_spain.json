@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-11-29T11:15:03Z",
+  "lastUpdated": "2026-11-29T11:30:04Z",
   "lineups": [
     {
       "homeTeam": "Malaga",
@@ -6731,6 +6731,105 @@
         },
         {
           "name": "Anthony Gordon",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Villarreal",
+      "dateTime": "2026-11-29T17:30:00Z",
+      "matchday": 14,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Ionut Radu",
+          "position": "Torwart"
+        },
+        {
+          "name": "Javi Rodríguez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sebastián Cáceres",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marcos Alonso",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sergio Carreira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aleix Febas",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ilaix Moriba",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Javi Galán",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hugo Álvarez",
+          "position": "Angriff"
+        },
+        {
+          "name": "Ferran Jutglà",
+          "position": "Angriff"
+        },
+        {
+          "name": "Williot Swedberg",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Péter Gulácsi",
+          "position": "Torwart"
+        },
+        {
+          "name": "Alex Freeman",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Logan Costa",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Renato Veiga",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Carlos Romero",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tajon Buchanan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Santi Comesaña",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pape Gueye",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tani Oluwaseyi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alberto Moleiro",
+          "position": "Angriff"
+        },
+        {
+          "name": "Georges Mikautadze",
           "position": "Angriff"
         }
       ]
