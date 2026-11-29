@@ -9499,19 +9499,6 @@
         "comment": null
       },
       {
-        "goalID": 152392,
-        "scoreTeam1": 2,
-        "scoreTeam2": 1,
-        "matchMinute": 47,
-        "goalGetterID": 24871,
-        "goalGetterName": "K. Shiogai",
-        "scoringTeamId": 131,
-        "isPenalty": false,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
         "goalID": 152391,
         "scoreTeam1": 2,
         "scoreTeam2": 0,
@@ -9522,6 +9509,19 @@
         "isPenalty": false,
         "isOwnGoal": false,
         "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 152392,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 47,
+        "goalGetterID": 24871,
+        "goalGetterName": "K. Shiogai",
+        "scoringTeamId": 131,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
         "comment": null
       }
     ],
@@ -11011,10 +11011,84 @@
       "tla": null,
       "wikidataId": "Q105853"
     },
-    "lastUpdateDateTime": "2026-09-10T17:46:07.68",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-28T14:55:31.463",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131851,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131852,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154110,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 41,
+        "goalGetterID": 18341,
+        "goalGetterName": "J. Brekalo",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154111,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 50,
+        "goalGetterID": 21338,
+        "goalGetterName": "S. Grønning",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154114,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 57,
+        "goalGetterID": 21338,
+        "goalGetterName": "S. Grønning",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154120,
+        "scoreTeam1": 4,
+        "scoreTeam2": 0,
+        "matchMinute": 64,
+        "goalGetterID": 18341,
+        "goalGetterName": "J. Brekalo",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -11050,10 +11124,71 @@
       "tla": null,
       "wikidataId": "Q6463"
     },
-    "lastUpdateDateTime": "2026-09-10T17:46:16.067",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-28T14:55:17.983",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131849,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131850,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154122,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": null,
+        "goalGetterID": 0,
+        "goalGetterName": "",
+        "scoringTeamId": 98,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154123,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 94,
+        "goalGetterID": 24807,
+        "goalGetterName": "Thomas Keller",
+        "scoringTeamId": 177,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 154124,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 95,
+        "goalGetterID": 27237,
+        "goalGetterName": "Kaan Inanoglu",
+        "scoringTeamId": 177,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -11089,10 +11224,71 @@
       "tla": null,
       "wikidataId": "Q8466"
     },
-    "lastUpdateDateTime": "2026-09-10T17:46:23.48",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-28T14:55:42.58",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131847,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131848,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154112,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 54,
+        "goalGetterID": 19870,
+        "goalGetterName": "Phil Harres",
+        "scoringTeamId": 104,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154121,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 66,
+        "goalGetterID": 23655,
+        "goalGetterName": "J. Therkelsen",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154119,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 68,
+        "goalGetterID": 23407,
+        "goalGetterName": "Lasse Rosenboom",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -11128,10 +11324,58 @@
       "tla": null,
       "wikidataId": "Q33748"
     },
-    "lastUpdateDateTime": "2026-09-10T17:46:38.25",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-28T22:23:10.163",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131899,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131900,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154187,
+        "scoreTeam1": 0,
+        "scoreTeam2": 0,
+        "matchMinute": null,
+        "goalGetterID": 0,
+        "goalGetterName": "",
+        "scoringTeamId": null,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154190,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 72,
+        "goalGetterID": 24285,
+        "goalGetterName": "Mustapha Bundu",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
