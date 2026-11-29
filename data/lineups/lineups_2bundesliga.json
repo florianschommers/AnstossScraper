@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-11-28T22:52:48Z",
+  "lastUpdated": "2026-11-29T11:45:01Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -5939,6 +5939,303 @@
         },
         {
           "name": "Lars Gindorf",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "1. FC Magdeburg",
+      "awayTeam": "Energie Cottbus",
+      "dateTime": "2026-11-29T12:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Dominik Reimann",
+          "position": "Torwart"
+        },
+        {
+          "name": "Alexander Nollenberger",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Anselmo Garcia MacNulty",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tobias Muller",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Pierre Nadjombe",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Moritz Kwarteng",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Felipe Chavez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luka Hyryläinen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Baris Atik",
+          "position": "Angriff"
+        },
+        {
+          "name": "Mateusz Zukowski",
+          "position": "Angriff"
+        },
+        {
+          "name": "Emmanuel Iyoha",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Marcel Lotka",
+          "position": "Torwart"
+        },
+        {
+          "name": "Christian Kinsombi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tim Campulka",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dominik Pelivan",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Henry Rorig",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Michelbrink",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leonardo Bittencourt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moritz Hannemann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jannis Boziaris",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tolcay Cigerci",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dmytro Bogdanov",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Eintracht Braunschweig",
+      "awayTeam": "VfL Wolfsburg",
+      "dateTime": "2026-11-29T12:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Ron-Thorben Hoffmann",
+          "position": "Torwart"
+        },
+        {
+          "name": "Fabio Di Michele",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tristan Wagner",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kevin Ehlers",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mehmet-Can Aydin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noah Katterbach",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Florian Flick",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yann Sturm",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robin Heusser",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aaron Opoku",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maximilian Entrup",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Timon Wellenreuther",
+          "position": "Torwart"
+        },
+        {
+          "name": "Joakim Mæhle",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yannick Gerhardt",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hauke Wahl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sael Kumbedi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maximilian Arnold",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Vinicius Souza",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabian Reese",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Muhammed Damar",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alexander Bernhardsson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robert Glatzel",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SpVgg Greuther Fürth",
+      "awayTeam": "DSC Arminia Bielefeld",
+      "dateTime": "2026-11-29T12:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Florian Hellstern",
+          "position": "Torwart"
+        },
+        {
+          "name": "Gian-Luca Itter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hendry Blank",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jannis Heuer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jannik Dehm",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Paul Will",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Shinta Karl Appelkamp",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aaron Keller",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ole Pohlmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Felix Klaus",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dennis Srbeny",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Jonas Thomas Kersken",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maximilian Grosser",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Stefano Russo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maximilian Bauer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Arne Sicker",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marius Wörl",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leon Jensen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Henri Koudossou",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jannik Rochelt",
+          "position": "Angriff"
+        },
+        {
+          "name": "Joel Grodowski",
+          "position": "Angriff"
+        },
+        {
+          "name": "Monju Momuluh",
           "position": "Angriff"
         }
       ]
