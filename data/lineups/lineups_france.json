@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-11-29T10:00:04Z",
+  "lastUpdated": "2026-11-29T10:15:05Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -6038,6 +6038,105 @@
         },
         {
           "name": "Amine Gouiri",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Toulouse",
+      "awayTeam": "Rennes",
+      "dateTime": "2026-11-29T16:15:00Z",
+      "matchday": 12,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Guillaume Restes",
+          "position": "Torwart"
+        },
+        {
+          "name": "Ismaïl Diallo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mark McKenzie",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Rasmus Nicolaisen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Christ Tapé",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Thomas Jorgensen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Cristian Cásseres Jr",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Niko Sigur",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Santiago Hidalgo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jacen Russell-Rowe",
+          "position": "Angriff"
+        },
+        {
+          "name": "Casper Tengstedt",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Brice Samba",
+          "position": "Torwart"
+        },
+        {
+          "name": "Anthony Rouault",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Abdelhamid Ait Boudlal",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Gonçalo Calisto de Oliveira",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bryan Reynolds",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ludovic Blas",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Djaoui Cisse",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sebastian Szymański",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mahamadou Nagida",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mousa Tamari",
+          "position": "Angriff"
+        },
+        {
+          "name": "Esteban Lepaul",
           "position": "Angriff"
         }
       ]
