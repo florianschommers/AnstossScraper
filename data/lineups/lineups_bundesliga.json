@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-11-29T10:15:01Z",
+  "lastUpdated": "2026-11-29T10:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -6038,6 +6038,105 @@
         },
         {
           "name": "Romulo",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "TSG Hoffenheim",
+      "awayTeam": "FC Augsburg",
+      "dateTime": "2026-11-29T16:30:00Z",
+      "matchday": 11,
+      "phase": "11. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Oliver Baumann",
+          "position": "Torwart"
+        },
+        {
+          "name": "Vladimír Coufal",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bernardo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Koki Machida",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mats Rots",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Andrej Kramarić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leon Avdullahu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alexander Prass",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adam Daghim",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adam Hložek",
+          "position": "Angriff"
+        },
+        {
+          "name": "Tim Lemperle",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Finn Dahmen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Abdulay Juma Bah",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yannik Keitel",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tim Schnitzer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marius Wolf",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robin Fellhauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabian Rieder",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hennes Behrens",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Anton Kade",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alexis Claude-Maurice",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Michael Gregoritsch",
           "position": "Angriff"
         }
       ]
