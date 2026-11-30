@@ -11411,10 +11411,71 @@
       "tla": null,
       "wikidataId": "Q107818"
     },
-    "lastUpdateDateTime": "2026-07-03T15:45:32.22",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-29T15:29:51.993",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131907,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131908,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154198,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 47,
+        "goalGetterID": 28149,
+        "goalGetterName": "Anselmo García MacNulty",
+        "scoringTeamId": 78,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 154210,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 77,
+        "goalGetterID": 24297,
+        "goalGetterName": "M. Zukowski",
+        "scoringTeamId": 78,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154213,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 87,
+        "goalGetterID": 27260,
+        "goalGetterName": "Dmytro Bogdanov",
+        "scoringTeamId": 93,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -11450,10 +11511,58 @@
       "tla": null,
       "wikidataId": "Q101859"
     },
-    "lastUpdateDateTime": "2026-07-03T15:45:42.787",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-29T15:21:47.157",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131909,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131910,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154209,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 80,
+        "goalGetterID": 18601,
+        "goalGetterName": "R. Glatzel",
+        "scoringTeamId": 131,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154212,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 90,
+        "goalGetterID": 28339,
+        "goalGetterName": "Robin Heusser",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -11489,9 +11598,30 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-07-03T15:45:52.8",
-    "matchIsFinished": false,
-    "matchResults": [],
+    "lastUpdateDateTime": "2026-11-29T15:20:11.967",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131911,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131912,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
     "goals": [],
     "location": null,
     "numberOfViewers": null
