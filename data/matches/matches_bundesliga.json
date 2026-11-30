@@ -10291,10 +10291,84 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-20T11:59:24.427",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-29T17:25:21.69",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131926,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131927,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154216,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 11,
+        "goalGetterID": 18472,
+        "goalGetterName": "I. Matanovic",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154218,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 43,
+        "goalGetterID": 18251,
+        "goalGetterName": "M. Eggestein",
+        "scoringTeamId": 112,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154224,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 53,
+        "goalGetterID": 18782,
+        "goalGetterName": "C. Nkunku",
+        "scoringTeamId": 1635,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154230,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 93,
+        "goalGetterID": 18529,
+        "goalGetterName": "C. Baumgartner",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1484,
       "locationCity": "Freiburg",
@@ -10334,10 +10408,84 @@
       "tla": null,
       "wikidataId": "Q15755"
     },
-    "lastUpdateDateTime": "2026-09-10T17:31:33.25",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-29T19:30:05.21",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131944,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 4,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131945,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 4,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154241,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 12,
+        "goalGetterID": 19020,
+        "goalGetterName": "Y. Keitel",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154249,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 23,
+        "goalGetterID": 627,
+        "goalGetterName": "F. Rieder",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154251,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 34,
+        "goalGetterID": 15612,
+        "goalGetterName": "M. Wolf ",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154252,
+        "scoreTeam1": 0,
+        "scoreTeam2": 4,
+        "matchMinute": 45,
+        "goalGetterID": 28272,
+        "goalGetterName": "J. Bah",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -10373,10 +10521,71 @@
       "tla": null,
       "wikidataId": "Q104761"
     },
-    "lastUpdateDateTime": "2026-11-20T12:00:17.863",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-11-29T21:24:56.217",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 131967,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 131968,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154278,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 8,
+        "goalGetterID": 19605,
+        "goalGetterName": "F. Nmecha",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154308,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 69,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154309,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 80,
+        "goalGetterID": 19677,
+        "goalGetterName": "E. Fernández",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 35,
       "locationCity": "Dortmund",
