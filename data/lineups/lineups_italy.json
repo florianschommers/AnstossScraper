@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-11-30T13:30:01Z",
+  "lastUpdated": "2026-11-30T13:45:01Z",
   "lineups": [
     {
       "homeTeam": "Genoa",
@@ -7820,6 +7820,105 @@
         },
         {
           "name": "Nikola Krstovic",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Cagliari",
+      "awayTeam": "AC Milan",
+      "dateTime": "2026-11-30T19:45:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Elia Caprile",
+          "position": "Torwart"
+        },
+        {
+          "name": "Zé Pedro",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Raphael Kofler",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Juan Rodriguez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adam Obert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Michel Adopo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Harry Winks",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alessandro Deiola",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alessandro Gianni Romano",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Daniel Maldini",
+          "position": "Angriff"
+        },
+        {
+          "name": "M'Bala Nzola",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Mike Maignan",
+          "position": "Torwart"
+        },
+        {
+          "name": "Mario Gila",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Koni De Winter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Strahinja Pavlović",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sankhoun Diawara",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yunus Musah",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ardon Jashari",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adrien Rabiot",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Diego Moreira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Pulisic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Francesco Camarda",
           "position": "Angriff"
         }
       ]
