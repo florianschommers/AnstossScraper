@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-11-30T03:35:15Z",
+  "lastUpdated": "2026-12-01T11:00:09Z",
   "matches": [
     {
       "matchday": 1,
@@ -1388,8 +1388,8 @@
       "homeTeam": "Espanyol",
       "awayTeam": "Getafe",
       "dateTime": "2026-11-30T20:00:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "0:0",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
@@ -1625,9 +1625,29 @@
     },
     {
       "matchday": 17,
-      "homeTeam": "Athletic Club",
-      "awayTeam": "Real Betis",
-      "dateTime": "2026-12-20T00:00:00Z",
+      "homeTeam": "Sevilla",
+      "awayTeam": "Racing Santander",
+      "dateTime": "2026-12-19T13:00:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 17,
+      "homeTeam": "Valencia",
+      "awayTeam": "Espanyol",
+      "dateTime": "2026-12-19T15:15:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 17,
+      "homeTeam": "Osasuna",
+      "awayTeam": "Villarreal",
+      "dateTime": "2026-12-19T17:30:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
@@ -1637,37 +1657,7 @@
       "matchday": 17,
       "homeTeam": "Barcelona",
       "awayTeam": "Real Sociedad",
-      "dateTime": "2026-12-20T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 17,
-      "homeTeam": "Celta Vigo",
-      "awayTeam": "Atletico Madrid",
-      "dateTime": "2026-12-20T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 17,
-      "homeTeam": "Deportivo A Coruna",
-      "awayTeam": "Real Madrid",
-      "dateTime": "2026-12-20T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 17,
-      "homeTeam": "Deportivo Alaves",
-      "awayTeam": "Elche",
-      "dateTime": "2026-12-20T00:00:00Z",
+      "dateTime": "2026-12-19T20:00:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
@@ -1685,19 +1675,9 @@
     },
     {
       "matchday": 17,
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
-      "dateTime": "2026-12-20T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 17,
       "homeTeam": "Rayo Vallecano",
       "awayTeam": "Malaga",
-      "dateTime": "2026-12-20T00:00:00Z",
+      "dateTime": "2026-12-20T13:00:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
@@ -1705,9 +1685,9 @@
     },
     {
       "matchday": 17,
-      "homeTeam": "Sevilla",
-      "awayTeam": "Racing Santander",
-      "dateTime": "2026-12-20T00:00:00Z",
+      "homeTeam": "Celta Vigo",
+      "awayTeam": "Atletico Madrid",
+      "dateTime": "2026-12-20T15:15:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
@@ -1715,9 +1695,29 @@
     },
     {
       "matchday": 17,
-      "homeTeam": "Valencia",
-      "awayTeam": "Espanyol",
-      "dateTime": "2026-12-20T00:00:00Z",
+      "homeTeam": "Deportivo Alaves",
+      "awayTeam": "Elche",
+      "dateTime": "2026-12-20T17:30:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 17,
+      "homeTeam": "Deportivo A Coruna",
+      "awayTeam": "Real Madrid",
+      "dateTime": "2026-12-20T20:00:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 17,
+      "homeTeam": "Athletic Club",
+      "awayTeam": "Real Betis",
+      "dateTime": "2026-12-21T20:00:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
