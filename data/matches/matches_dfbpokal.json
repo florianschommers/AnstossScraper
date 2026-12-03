@@ -1082,12 +1082,12 @@
     ],
     "goals": [
       {
-        "goalID": 145814,
-        "scoreTeam1": 2,
-        "scoreTeam2": 2,
+        "goalID": 145819,
+        "scoreTeam1": 3,
+        "scoreTeam2": 4,
         "matchMinute": null,
-        "goalGetterID": 27214,
-        "goalGetterName": "M. Cvjetinovic",
+        "goalGetterID": 19011,
+        "goalGetterName": "C. Rizzuto",
         "scoringTeamId": 3078,
         "isPenalty": true,
         "isOwnGoal": false,
@@ -1121,19 +1121,6 @@
         "comment": null
       },
       {
-        "goalID": 145819,
-        "scoreTeam1": 3,
-        "scoreTeam2": 4,
-        "matchMinute": null,
-        "goalGetterID": 19011,
-        "goalGetterName": "C. Rizzuto",
-        "scoringTeamId": 3078,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
         "goalID": 145820,
         "scoreTeam1": 3,
         "scoreTeam2": 5,
@@ -1154,6 +1141,19 @@
         "goalGetterID": 18341,
         "goalGetterName": "J. Brekalo",
         "scoringTeamId": 54,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 145814,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": null,
+        "goalGetterID": 27214,
+        "goalGetterName": "M. Cvjetinovic",
+        "scoringTeamId": 3078,
         "isPenalty": true,
         "isOwnGoal": false,
         "isOvertime": false,
@@ -1267,32 +1267,6 @@
     ],
     "goals": [
       {
-        "goalID": 145816,
-        "scoreTeam1": 1,
-        "scoreTeam2": 2,
-        "matchMinute": null,
-        "goalGetterID": 18451,
-        "goalGetterName": "J. Justvan",
-        "scoringTeamId": 79,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
-        "goalID": 145828,
-        "scoreTeam1": 4,
-        "scoreTeam2": 4,
-        "matchMinute": null,
-        "goalGetterID": 19956,
-        "goalGetterName": "Tobias Eisenhuth",
-        "scoringTeamId": 2199,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
         "goalID": 145818,
         "scoreTeam1": 2,
         "scoreTeam2": 2,
@@ -1332,12 +1306,12 @@
         "comment": null
       },
       {
-        "goalID": 145827,
-        "scoreTeam1": 3,
-        "scoreTeam2": 4,
+        "goalID": 145831,
+        "scoreTeam1": 5,
+        "scoreTeam2": 6,
         "matchMinute": null,
-        "goalGetterID": 24949,
-        "goalGetterName": "A. Markhiev",
+        "goalGetterID": 23541,
+        "goalGetterName": "C. Moustfa",
         "scoringTeamId": 79,
         "isPenalty": true,
         "isOwnGoal": false,
@@ -1358,6 +1332,19 @@
         "comment": null
       },
       {
+        "goalID": 145827,
+        "scoreTeam1": 3,
+        "scoreTeam2": 4,
+        "matchMinute": null,
+        "goalGetterID": 24949,
+        "goalGetterName": "A. Markhiev",
+        "scoringTeamId": 79,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
         "goalID": 145826,
         "scoreTeam1": 3,
         "scoreTeam2": 3,
@@ -1371,13 +1358,26 @@
         "comment": null
       },
       {
-        "goalID": 145831,
-        "scoreTeam1": 5,
-        "scoreTeam2": 6,
+        "goalID": 145816,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
         "matchMinute": null,
-        "goalGetterID": 23541,
-        "goalGetterName": "C. Moustfa",
+        "goalGetterID": 18451,
+        "goalGetterName": "J. Justvan",
         "scoringTeamId": 79,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 145828,
+        "scoreTeam1": 4,
+        "scoreTeam2": 4,
+        "matchMinute": null,
+        "goalGetterID": 19956,
+        "goalGetterName": "Tobias Eisenhuth",
+        "scoringTeamId": 2199,
         "isPenalty": true,
         "isOwnGoal": false,
         "isOvertime": false,
@@ -1843,6 +1843,19 @@
     ],
     "goals": [
       {
+        "goalID": 145855,
+        "scoreTeam1": 5,
+        "scoreTeam2": 2,
+        "matchMinute": null,
+        "goalGetterID": 27229,
+        "goalGetterName": "Franz Xaver Bleicher",
+        "scoringTeamId": 529,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
         "goalID": 145853,
         "scoreTeam1": 3,
         "scoreTeam2": 2,
@@ -1862,19 +1875,6 @@
         "matchMinute": null,
         "goalGetterID": 27228,
         "goalGetterName": "Luca Molinari",
-        "scoringTeamId": 529,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
-        "goalID": 145855,
-        "scoreTeam1": 5,
-        "scoreTeam2": 2,
-        "matchMinute": null,
-        "goalGetterID": 27229,
-        "goalGetterName": "Franz Xaver Bleicher",
         "scoringTeamId": 529,
         "isPenalty": true,
         "isOwnGoal": false,
@@ -4888,12 +4888,12 @@
         "comment": null
       },
       {
-        "goalID": 151500,
-        "scoreTeam1": 4,
+        "goalID": 151501,
+        "scoreTeam1": 5,
         "scoreTeam2": 0,
         "matchMinute": 78,
-        "goalGetterID": 23629,
-        "goalGetterName": "Í. Jóhannesson",
+        "goalGetterID": 28062,
+        "goalGetterName": "S. Sebulonsen",
         "scoringTeamId": 65,
         "isPenalty": false,
         "isOwnGoal": false,
@@ -4901,12 +4901,12 @@
         "comment": null
       },
       {
-        "goalID": 151501,
-        "scoreTeam1": 5,
+        "goalID": 151500,
+        "scoreTeam1": 4,
         "scoreTeam2": 0,
         "matchMinute": 78,
-        "goalGetterID": 28062,
-        "goalGetterName": "S. Sebulonsen",
+        "goalGetterID": 23629,
+        "goalGetterName": "Í. Jóhannesson",
         "scoringTeamId": 65,
         "isPenalty": false,
         "isOwnGoal": false,
@@ -5682,19 +5682,6 @@
         "comment": null
       },
       {
-        "goalID": 151544,
-        "scoreTeam1": 3,
-        "scoreTeam2": 3,
-        "matchMinute": null,
-        "goalGetterID": 27148,
-        "goalGetterName": "G. Balzi",
-        "scoringTeamId": 104,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
         "goalID": 151545,
         "scoreTeam1": 4,
         "scoreTeam2": 3,
@@ -5708,12 +5695,38 @@
         "comment": null
       },
       {
+        "goalID": 151544,
+        "scoreTeam1": 3,
+        "scoreTeam2": 3,
+        "matchMinute": null,
+        "goalGetterID": 27148,
+        "goalGetterName": "G. Balzi",
+        "scoringTeamId": 104,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
         "goalID": 151541,
         "scoreTeam1": 1,
         "scoreTeam2": 2,
         "matchMinute": null,
         "goalGetterID": 18327,
         "goalGetterName": "A. Kramaric",
+        "scoringTeamId": 175,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 151546,
+        "scoreTeam1": 4,
+        "scoreTeam2": 4,
+        "matchMinute": null,
+        "goalGetterID": 20511,
+        "goalGetterName": "A. Prass",
         "scoringTeamId": 175,
         "isPenalty": true,
         "isOwnGoal": false,
@@ -5741,19 +5754,6 @@
         "goalGetterID": 19870,
         "goalGetterName": "Phil Harres",
         "scoringTeamId": 104,
-        "isPenalty": true,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
-        "goalID": 151546,
-        "scoreTeam1": 4,
-        "scoreTeam2": 4,
-        "matchMinute": null,
-        "goalGetterID": 20511,
-        "goalGetterName": "A. Prass",
-        "scoringTeamId": 175,
         "isPenalty": true,
         "isOwnGoal": false,
         "isOvertime": false,
@@ -6716,10 +6716,159 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-04T16:52:34.18",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-02T20:41:52.27",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132062,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132063,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      },
+      {
+        "resultID": 132069,
+        "resultName": "Verlängerung",
+        "pointsTeam1": 4,
+        "pointsTeam2": 5,
+        "resultOrderID": 3,
+        "resultTypeID": 4,
+        "resultTypeKind": "AfterExtraTime",
+        "resultDescription": "Ergebnis nach Verlängerung"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154437,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 17,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154438,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 36,
+        "goalGetterID": 22891,
+        "goalGetterName": "A. Nusa",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154439,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 38,
+        "goalGetterID": 23595,
+        "goalGetterName": "E. Banzuzi",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154443,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 53,
+        "goalGetterID": 23648,
+        "goalGetterName": "J. Quansah",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154445,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 66,
+        "goalGetterID": 20081,
+        "goalGetterName": "Ibrahim Maza",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154447,
+        "scoreTeam1": 3,
+        "scoreTeam2": 3,
+        "matchMinute": 74,
+        "goalGetterID": 20828,
+        "goalGetterName": "R. Reitz",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154449,
+        "scoreTeam1": 3,
+        "scoreTeam2": 4,
+        "matchMinute": 105,
+        "goalGetterID": 20252,
+        "goalGetterName": "B. Henrichs",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154452,
+        "scoreTeam1": 4,
+        "scoreTeam2": 4,
+        "matchMinute": 113,
+        "goalGetterID": 23576,
+        "goalGetterName": "C. Kofane",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154453,
+        "scoreTeam1": 4,
+        "scoreTeam2": 5,
+        "matchMinute": 119,
+        "goalGetterID": 18782,
+        "goalGetterName": "C. Nkunku",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -6755,10 +6904,71 @@
       "tla": null,
       "wikidataId": "Q106394"
     },
-    "lastUpdateDateTime": "2026-11-04T16:52:53.35",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-02T19:51:51.807",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132064,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132065,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154440,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 42,
+        "goalGetterID": 24246,
+        "goalGetterName": "Y. Suzuki",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154442,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 54,
+        "goalGetterID": 27206,
+        "goalGetterName": "Ibrahim Kanaté",
+        "scoringTeamId": 76,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154446,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 71,
+        "goalGetterID": 18472,
+        "goalGetterName": "I. Matanovic",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -6794,10 +7004,123 @@
       "tla": null,
       "wikidataId": "Q41420"
     },
-    "lastUpdateDateTime": "2026-11-04T16:53:15.503",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-02T22:40:24.273",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132070,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132071,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 5,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154463,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 15,
+        "goalGetterID": 19126,
+        "goalGetterName": "J. Burkardt",
+        "scoringTeamId": 91,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154465,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 52,
+        "goalGetterID": 24134,
+        "goalGetterName": "Fabio Silva",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154467,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 67,
+        "goalGetterID": 23685,
+        "goalGetterName": "Younes Ebnoutalib",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154468,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 81,
+        "goalGetterID": 23685,
+        "goalGetterName": "Younes Ebnoutalib",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154469,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 86,
+        "goalGetterID": 19605,
+        "goalGetterName": "F. Nmecha",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154470,
+        "scoreTeam1": 4,
+        "scoreTeam2": 2,
+        "matchMinute": 92,
+        "goalGetterID": 22918,
+        "goalGetterName": "F. Chaïbi",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 154471,
+        "scoreTeam1": 5,
+        "scoreTeam2": 2,
+        "matchMinute": 94,
+        "goalGetterID": 23685,
+        "goalGetterName": "Younes Ebnoutalib",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -6833,10 +7156,71 @@
       "tla": null,
       "wikidataId": "Q15755"
     },
-    "lastUpdateDateTime": "2026-11-04T16:53:29.83",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-02T22:46:56.883",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132072,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132073,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154464,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 14,
+        "goalGetterID": 17485,
+        "goalGetterName": "Koji Miyoshi",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154466,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 54,
+        "goalGetterID": 18815,
+        "goalGetterName": "M. Gregoritsch",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154472,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 88,
+        "goalGetterID": 627,
+        "goalGetterName": "F. Rieder",
+        "scoringTeamId": 95,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   }
