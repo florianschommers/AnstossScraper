@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-05T13:30:07Z",
+  "lastUpdated": "2026-12-05T13:45:09Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -6434,6 +6434,303 @@
         },
         {
           "name": "Cameron Archer",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "AS Monaco",
+      "awayTeam": "Angers",
+      "dateTime": "2026-12-05T19:45:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Lukas Hradecky",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jordan Teze",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sadibou Sane",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eric Dier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vanderson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Denis Zakaria",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lamine Camara",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Mawissa",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Takumi Minamino",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matthis Abline",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Folarin Balogun",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Anthony Lopes",
+          "position": "Torwart"
+        },
+        {
+          "name": "Lilian Raolisoa",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Emmanuel Biumla",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ousmane Camara",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jordan Lefort",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Joseph Kalulu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Branco Van den Boomen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Haris Belkebla",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yassin Belkhdim",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Amine El Ouazzani",
+          "position": "Angriff"
+        },
+        {
+          "name": "Peter Prosper",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Paris FC",
+      "awayTeam": "Le Mans",
+      "dateTime": "2026-12-05T19:45:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Kevin Trapp",
+          "position": "Torwart"
+        },
+        {
+          "name": "Adama Camara",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Samir Chergui",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Diego Coppola",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hamari Traoré",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maxime Lopez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pierre Lees-Melou",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luca Koleosho",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pablo Pagis",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moses Simon",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lassine Sinayoko",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Nicolas Kocik",
+          "position": "Torwart"
+        },
+        {
+          "name": "Rayan Bamba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Samuel Yohou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Harold Voyer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lucas Buades",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jean Vercruysse",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Bretelle",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Daouda Traore",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Calodat",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Louis Mafouta",
+          "position": "Angriff"
+        },
+        {
+          "name": "Dame Gueye",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Strasbourg",
+      "awayTeam": "Lorient",
+      "dateTime": "2026-12-05T19:45:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Filip Jörgensen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Lucas Hogsberg",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ismael Doukoure",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Karim Coulibaly",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mateo del Blanco",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Samir El Mourabet",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pape Diop",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gessime Yassine",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sebastian Nanasi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Martial Godo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Conrad Harder",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Yvon Mvogo",
+          "position": "Torwart"
+        },
+        {
+          "name": "Nathaniel Adjei",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Montassar Talbi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nosa Edward Obaretin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dembo Sylla",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Noah Cadiou",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Arthur Avom Ebong",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Arsene Kouassi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jean-Victor Makengo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Souleymane Faye",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mamadou Koné",
           "position": "Angriff"
         }
       ]
