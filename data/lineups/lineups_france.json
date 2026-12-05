@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-04T22:52:41Z",
+  "lastUpdated": "2026-12-05T10:15:06Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -6335,6 +6335,105 @@
         },
         {
           "name": "Ferran Torres",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Lille",
+      "awayTeam": "Auxerre",
+      "dateTime": "2026-12-05T16:15:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Berke Ozer",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maxima Adeagan Goffi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nathan Ngoy",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Isaac Cossier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Romain Perraud",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Benjamin Andre",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nabil Bentaleb",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ethan Mbappé",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hakon Arnar Haraldsson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Soriba Diaoune",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ayase Ueda",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Paul Nardi",
+          "position": "Torwart"
+        },
+        {
+          "name": "Telli Siwe",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sinaly Diomande",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Axel Tuanzebe",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marvin Senaya",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Naouirou Ahamada",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pierre Ekwah",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fredrik Oppegård",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Romain Faivre",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kevin Danois",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Cameron Archer",
           "position": "Angriff"
         }
       ]
