@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-05T11:15:01Z",
+  "lastUpdated": "2026-12-05T11:30:02Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -6830,6 +6830,105 @@
         },
         {
           "name": "Alexander Rossing Lelesiit",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "SV Werder Bremen",
+      "dateTime": "2026-12-05T17:30:00Z",
+      "matchday": 12,
+      "phase": "12. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Noah Atubolu",
+          "position": "Torwart"
+        },
+        {
+          "name": "Ansgar Knauff",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Robin Koch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lilian Brassier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Elias Baum",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ayoube Amaimouni",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mario Götze",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Raphael Onyedika",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fares Chaibi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Younes Ebnoutalib",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jonathan Burkardt",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Karl Hein",
+          "position": "Torwart"
+        },
+        {
+          "name": "Arthur",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Amos Pieper",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marco Friedl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Olivier Deman",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ludovit Reis",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Youri Regeer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Eren Dinkçi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chuki",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Paul Erevbenagie",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Niclas Füllkrug",
           "position": "Angriff"
         }
       ]
