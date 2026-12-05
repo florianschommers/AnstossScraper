@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-05T18:46:16Z",
+  "lastUpdated": "2026-12-05T19:01:17Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -6731,6 +6731,105 @@
         },
         {
           "name": "Phil Harres",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Hannover 96",
+      "awayTeam": "Hertha BSC",
+      "dateTime": "2026-12-05T19:30:00Z",
+      "matchday": 14,
+      "phase": "14. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Leo Weinkauf",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jean Hugonet",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Boris Tomiak",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bastian Allgeier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Franz Roggow",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maurice Neubauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kolja Oudenne",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marcel Hartel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Husseyn Chakroun",
+          "position": "Angriff"
+        },
+        {
+          "name": "Stefán Teitur Thórdarson",
+          "position": "Angriff"
+        },
+        {
+          "name": "Waniss Taibi",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Marius Gersbeck",
+          "position": "Torwart"
+        },
+        {
+          "name": "Mads Pedersen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Márton Dárdai",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Linus Jasper Gechter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Deyovaisio Zeefuik",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kevin Sessa",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Paul Seguin",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Josip Brekalo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jón Dagur Þorsteinsson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Oluwaseun Adewumi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gustaf Nilsson",
           "position": "Angriff"
         }
       ]

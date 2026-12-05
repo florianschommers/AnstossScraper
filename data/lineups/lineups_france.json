@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-05T18:46:19Z",
+  "lastUpdated": "2026-12-05T19:01:21Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -6648,15 +6648,15 @@
           "position": "Torwart"
         },
         {
+          "name": "Karim Coulibaly",
+          "position": "Abwehr"
+        },
+        {
           "name": "Lucas Hogsberg",
           "position": "Abwehr"
         },
         {
-          "name": "Ismael Doukoure",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Karim Coulibaly",
+          "name": "Pape Diop",
           "position": "Abwehr"
         },
         {
@@ -6668,7 +6668,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Pape Diop",
+          "name": "Tyrese Noubissie",
           "position": "Mittelfeld"
         },
         {
@@ -6694,7 +6694,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Nathaniel Adjei",
+          "name": "Srdan Kuzmic",
           "position": "Abwehr"
         },
         {
@@ -6702,11 +6702,11 @@
           "position": "Abwehr"
         },
         {
-          "name": "Nosa Edward Obaretin",
+          "name": "Isaak Touré",
           "position": "Abwehr"
         },
         {
-          "name": "Dembo Sylla",
+          "name": "Theo Le Bris",
           "position": "Mittelfeld"
         },
         {
@@ -6718,7 +6718,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Arsene Kouassi",
+          "name": "Dembo Sylla",
           "position": "Mittelfeld"
         },
         {
@@ -6732,6 +6732,105 @@
         {
           "name": "Mamadou Koné",
           "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Lens",
+      "awayTeam": "Le Havre",
+      "dateTime": "2026-12-05T19:45:00Z",
+      "matchday": 13,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Robin Risser",
+          "position": "Torwart"
+        },
+        {
+          "name": "Ismaelo Ganiou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jean-Clair Todibo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Saud Abdulhamid",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yassine Titraoui",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Amadou Haidara",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matthieu Udol",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Florian Thauvin",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mezian Mesloub Soares",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jhoanner Chavez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Abdallah Sima",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Ayumu Seko",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kaito Mizuta",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ahmed Touba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vincent Sasso",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Elias Jelert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sota Nakamura",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rassoul Ndiaye",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Josh Maja",
+          "position": "Angriff"
+        },
+        {
+          "name": "Arnaud Bodart",
+          "position": "Torwart"
+        },
+        {
+          "name": "Djibril Ouziad",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hakim Dongopandji",
+          "position": "Mittelfeld"
         }
       ]
     }
