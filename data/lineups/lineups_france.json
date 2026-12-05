@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-05T19:01:21Z",
+  "lastUpdated": "2026-12-05T19:16:20Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -6508,7 +6508,7 @@
           "position": "Abwehr"
         },
         {
-          "name": "Jordan Lefort",
+          "name": "Maël Gernigon",
           "position": "Abwehr"
         },
         {
@@ -6532,7 +6532,7 @@
           "position": "Angriff"
         },
         {
-          "name": "Peter Prosper",
+          "name": "Amine Sbai",
           "position": "Angriff"
         }
       ]
@@ -6573,7 +6573,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Luca Koleosho",
+          "name": "Ilan Kebbal",
           "position": "Mittelfeld"
         },
         {
@@ -6581,7 +6581,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Moses Simon",
+          "name": "Luca Koleosho",
           "position": "Mittelfeld"
         },
         {
@@ -6603,23 +6603,23 @@
           "position": "Abwehr"
         },
         {
-          "name": "Harold Voyer",
+          "name": "Raúl Torrente",
           "position": "Abwehr"
-        },
-        {
-          "name": "Lucas Buades",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Jean Vercruysse",
-          "position": "Mittelfeld"
         },
         {
           "name": "Lucas Bretelle",
           "position": "Mittelfeld"
         },
         {
+          "name": "Lucas Buades",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Daouda Traore",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jean Vercruysse",
           "position": "Mittelfeld"
         },
         {
@@ -6648,7 +6648,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Karim Coulibaly",
+          "name": "Tyrese Noubissie",
           "position": "Abwehr"
         },
         {
@@ -6656,7 +6656,7 @@
           "position": "Abwehr"
         },
         {
-          "name": "Pape Diop",
+          "name": "Karim Coulibaly",
           "position": "Abwehr"
         },
         {
@@ -6668,7 +6668,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Tyrese Noubissie",
+          "name": "Pape Diop",
           "position": "Mittelfeld"
         },
         {
@@ -6747,19 +6747,19 @@
           "position": "Torwart"
         },
         {
-          "name": "Ismaelo Ganiou",
-          "position": "Abwehr"
-        },
-        {
           "name": "Jean-Clair Todibo",
           "position": "Abwehr"
         },
         {
-          "name": "Saud Abdulhamid",
-          "position": "Mittelfeld"
+          "name": "Ismaelo Ganiou",
+          "position": "Abwehr"
         },
         {
-          "name": "Yassine Titraoui",
+          "name": "Jhoanner Chavez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matthieu Udol",
           "position": "Mittelfeld"
         },
         {
@@ -6767,11 +6767,11 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Matthieu Udol",
+          "name": "Yassine Titraoui",
           "position": "Mittelfeld"
         },
         {
-          "name": "Florian Thauvin",
+          "name": "Saud Abdulhamid",
           "position": "Mittelfeld"
         },
         {
@@ -6779,8 +6779,8 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Jhoanner Chavez",
-          "position": "Abwehr"
+          "name": "Florian Thauvin",
+          "position": "Mittelfeld"
         },
         {
           "name": "Abdallah Sima",
@@ -6789,27 +6789,23 @@
       ],
       "awayLineup": [
         {
-          "name": "Ayumu Seko",
+          "name": "Arnaud Bodart",
+          "position": "Torwart"
+        },
+        {
+          "name": "Vincent Sasso",
           "position": "Abwehr"
         },
         {
-          "name": "Kaito Mizuta",
-          "position": "Mittelfeld"
+          "name": "Ayumu Seko",
+          "position": "Abwehr"
         },
         {
           "name": "Ahmed Touba",
           "position": "Abwehr"
         },
         {
-          "name": "Vincent Sasso",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Elias Jelert",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Sota Nakamura",
+          "name": "Djibril Ouziad",
           "position": "Mittelfeld"
         },
         {
@@ -6817,20 +6813,24 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Josh Maja",
-          "position": "Angriff"
-        },
-        {
-          "name": "Arnaud Bodart",
-          "position": "Torwart"
-        },
-        {
-          "name": "Djibril Ouziad",
-          "position": "Abwehr"
+          "name": "Sota Nakamura",
+          "position": "Mittelfeld"
         },
         {
           "name": "Hakim Dongopandji",
           "position": "Mittelfeld"
+        },
+        {
+          "name": "Elias Jelert",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kaito Mizuta",
+          "position": "Angriff"
+        },
+        {
+          "name": "Josh Maja",
+          "position": "Angriff"
         }
       ]
     }
