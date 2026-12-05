@@ -11658,9 +11658,30 @@
       "tla": null,
       "wikidataId": "Q141931"
     },
-    "lastUpdateDateTime": "2026-11-05T16:27:22.55",
-    "matchIsFinished": false,
-    "matchResults": [],
+    "lastUpdateDateTime": "2026-12-04T20:23:51.863",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132192,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132193,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
     "goals": [],
     "location": null,
     "numberOfViewers": null
@@ -11697,10 +11718,71 @@
       "tla": null,
       "wikidataId": "Q160530"
     },
-    "lastUpdateDateTime": "2026-11-05T16:27:34.56",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-04T20:28:15.453",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132194,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132195,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154690,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 10,
+        "goalGetterID": 18537,
+        "goalGetterName": "D. Kyereh",
+        "scoringTeamId": 36,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154692,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 37,
+        "goalGetterID": 23763,
+        "goalGetterName": "J. Butler",
+        "scoringTeamId": 93,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154701,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 60,
+        "goalGetterID": 19233,
+        "goalGetterName": "C. Kinsombi",
+        "scoringTeamId": 93,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
