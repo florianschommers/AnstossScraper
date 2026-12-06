@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-06T10:15:01Z",
+  "lastUpdated": "2026-12-06T10:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -7028,6 +7028,105 @@
         },
         {
           "name": "Serhou Guirassy",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SV 07 Elversberg",
+      "awayTeam": "VfB Stuttgart",
+      "dateTime": "2026-12-06T16:30:00Z",
+      "matchday": 12,
+      "phase": "12. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Nicolas Kristof",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jan Gyamerah",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Finn Pinckert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maximilian Rohr",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lasse Gunther",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Felix Keidel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lukasz Poreba",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lukas Petkov",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Francis Onyeka",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maurice Krattenmacher",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "David Mokwa",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Fabian Bredlow",
+          "position": "Torwart"
+        },
+        {
+          "name": "Luca Jaquez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ameen Al-Dakhil",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ramon Hendriks",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jamie Leweling",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Atakan Karazor",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Grischa Prömel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maximilian Mittelstädt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Deniz Undav",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chris Führich",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ermedin Demirović",
           "position": "Angriff"
         }
       ]
