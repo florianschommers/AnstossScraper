@@ -3228,19 +3228,6 @@
         "comment": null
       },
       {
-        "goalID": 146879,
-        "scoreTeam1": 3,
-        "scoreTeam2": 2,
-        "matchMinute": 49,
-        "goalGetterID": 24192,
-        "goalGetterName": "King Manu",
-        "scoringTeamId": 93,
-        "isPenalty": false,
-        "isOwnGoal": false,
-        "isOvertime": false,
-        "comment": null
-      },
-      {
         "goalID": 146876,
         "scoreTeam1": 3,
         "scoreTeam2": 1,
@@ -3251,6 +3238,19 @@
         "isPenalty": false,
         "isOwnGoal": false,
         "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 146879,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 49,
+        "goalGetterID": 24192,
+        "goalGetterName": "King Manu",
+        "scoringTeamId": 93,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
         "comment": null
       },
       {
@@ -11818,11 +11818,115 @@
       "tla": null,
       "wikidataId": "Q153539"
     },
-    "lastUpdateDateTime": "2026-11-05T16:28:15.243",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
+    "lastUpdateDateTime": "2026-12-05T14:57:47.29",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132228,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132229,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154746,
+        "scoreTeam1": 0,
+        "scoreTeam2": 0,
+        "matchMinute": null,
+        "goalGetterID": 24205,
+        "goalGetterName": "Omar Sillah",
+        "scoringTeamId": null,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154748,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 31,
+        "goalGetterID": 28471,
+        "goalGetterName": "A. Murphy",
+        "scoringTeamId": 76,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154750,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 35,
+        "goalGetterID": 24290,
+        "goalGetterName": "F. Ademi",
+        "scoringTeamId": 115,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154754,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 63,
+        "goalGetterID": 23991,
+        "goalGetterName": "Paul Joly",
+        "scoringTeamId": 76,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154761,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 76,
+        "goalGetterID": 16304,
+        "goalGetterName": "M. Ritter",
+        "scoringTeamId": 76,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154766,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 90,
+        "goalGetterID": 18302,
+        "goalGetterName": "D. Srbeny",
+        "scoringTeamId": 115,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 437,
+      "locationCity": "Kaiserslautern",
+      "locationStadium": "Fritz-Walter-Stadion"
+    },
     "numberOfViewers": null
   },
   {
@@ -11857,11 +11961,89 @@
       "tla": null,
       "wikidataId": "Q105861"
     },
-    "lastUpdateDateTime": "2026-11-05T16:28:24.38",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
+    "lastUpdateDateTime": "2026-12-05T14:56:18.823",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132230,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 2,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132231,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154747,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 30,
+        "goalGetterID": 23988,
+        "goalGetterName": "C. Rasmussen",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154749,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 35,
+        "goalGetterID": 28472,
+        "goalGetterName": "J.Steuckers",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154753,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 63,
+        "goalGetterID": 18387,
+        "goalGetterName": "G. Holtmann",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154765,
+        "scoreTeam1": 1,
+        "scoreTeam2": 3,
+        "matchMinute": 90,
+        "goalGetterID": 24314,
+        "goalGetterName": "F. Otto",
+        "scoringTeamId": 79,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 1111,
+      "locationCity": "Nürnberg",
+      "locationStadium": "Max-Morlock-Stadion"
+    },
     "numberOfViewers": null
   },
   {
@@ -11896,11 +12078,50 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-05T16:28:38.627",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
+    "lastUpdateDateTime": "2026-12-05T14:56:20.353",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132232,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132233,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154745,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 4,
+        "goalGetterID": 27148,
+        "goalGetterName": "G. Balzi",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 74,
+      "locationCity": "Karlsruhe",
+      "locationStadium": "Wildparkstadion"
+    },
     "numberOfViewers": null
   },
   {
@@ -11935,10 +12156,110 @@
       "tla": null,
       "wikidataId": "Q102720"
     },
-    "lastUpdateDateTime": "2026-11-05T16:28:54.327",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T22:32:30.383",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132268,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 2,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132269,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154803,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 15,
+        "goalGetterID": 18341,
+        "goalGetterName": "J. Brekalo",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154804,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 18,
+        "goalGetterID": 27251,
+        "goalGetterName": "Jón Dagur Thorsteinsson",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154805,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 74,
+        "goalGetterID": 23647,
+        "goalGetterName": "Ime Okon",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154806,
+        "scoreTeam1": 1,
+        "scoreTeam2": 3,
+        "matchMinute": 75,
+        "goalGetterID": 27178,
+        "goalGetterName": "O. Adewumi",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154807,
+        "scoreTeam1": 2,
+        "scoreTeam2": 3,
+        "matchMinute": 86,
+        "goalGetterID": 25013,
+        "goalGetterName": "S. Teitur Thórdarson",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154808,
+        "scoreTeam1": 3,
+        "scoreTeam2": 3,
+        "matchMinute": 95,
+        "goalGetterID": 28479,
+        "goalGetterName": "L.Weinkauf",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
