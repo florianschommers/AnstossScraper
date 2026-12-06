@@ -10625,7 +10625,7 @@
       "tla": null,
       "wikidataId": "Q160532"
     },
-    "lastUpdateDateTime": "2026-12-04T22:24:02.377",
+    "lastUpdateDateTime": "2026-12-05T17:01:33.287",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -10669,7 +10669,7 @@
       "locationCity": "München",
       "locationStadium": "Allianz Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 75024
   },
   {
     "matchID": 83256,
@@ -10703,16 +10703,90 @@
       "tla": null,
       "wikidataId": "Q105254"
     },
-    "lastUpdateDateTime": "2026-11-20T12:04:13.88",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T17:44:49.973",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132254,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132255,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154780,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 2,
+        "goalGetterID": 18976,
+        "goalGetterName": "P. Tietz",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154782,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 10,
+        "goalGetterID": 20828,
+        "goalGetterName": "R. Reitz",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154794,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 82,
+        "goalGetterID": 16893,
+        "goalGetterName": "Lee Jae-sung",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154795,
+        "scoreTeam1": 1,
+        "scoreTeam2": 3,
+        "matchMinute": 85,
+        "goalGetterID": 21134,
+        "goalGetterName": "M. Finkgräfe",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": true,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 478,
       "locationCity": "Leipzig",
       "locationStadium": "Red Bull Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 41360
   },
   {
     "matchID": 83257,
@@ -10746,16 +10820,90 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-20T12:04:31.213",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T20:07:16.257",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132256,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132257,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154781,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 4,
+        "goalGetterID": 24912,
+        "goalGetterName": "W. Mohya",
+        "scoringTeamId": 87,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154793,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 80,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154796,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 89,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154799,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 96,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 28,
       "locationCity": "Leverkusen",
       "locationStadium": "BayArena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 30000
   },
   {
     "matchID": 83258,
@@ -10789,16 +10937,64 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-20T12:05:20.56",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T17:26:27.21",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132258,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132259,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154787,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 26,
+        "goalGetterID": 18337,
+        "goalGetterName": "V. Grifo",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154788,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 37,
+        "goalGetterID": 23997,
+        "goalGetterName": "A. Daghim",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1484,
       "locationCity": "Freiburg",
       "locationStadium": "Europa-Park Stadion"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 32700
   },
   {
     "matchID": 83260,
@@ -10832,16 +11028,64 @@
       "tla": null,
       "wikidataId": "Q104770"
     },
-    "lastUpdateDateTime": "2026-11-20T12:05:37.03",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T17:22:33",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132260,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132261,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154790,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 75,
+        "goalGetterID": 18982,
+        "goalGetterName": "B. Sosa",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": true,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154797,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 91,
+        "goalGetterID": 28477,
+        "goalGetterName": "J. Simpson-Pusey",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1029,
       "locationCity": "Augsburg",
       "locationStadium": "WWK Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 30660
   },
   {
     "matchID": 83261,
@@ -10875,16 +11119,77 @@
       "tla": null,
       "wikidataId": "Q51974"
     },
-    "lastUpdateDateTime": "2026-11-20T12:06:07.02",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T17:27:30.623",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132262,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132263,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154783,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 17,
+        "goalGetterID": 24300,
+        "goalGetterName": "Fábio Vieira",
+        "scoringTeamId": 100,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154784,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 20,
+        "goalGetterID": 23246,
+        "goalGetterName": "A. Ilic",
+        "scoringTeamId": 80,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154798,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 92,
+        "goalGetterID": 24854,
+        "goalGetterName": "N. Capaldo",
+        "scoringTeamId": 100,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 82,
       "locationCity": "Berlin",
       "locationStadium": "Alte Försterei"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 22012
   },
   {
     "matchID": 83259,
@@ -10918,16 +11223,77 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-20T12:06:32.693",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-05T20:24:55.453",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132266,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132267,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154800,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 20,
+        "goalGetterID": 28478,
+        "goalGetterName": "M.Schmetgens",
+        "scoringTeamId": 134,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154801,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 29,
+        "goalGetterID": 925,
+        "goalGetterName": "Friend",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": true,
+        "isOvertime": false,
+        "comment": ""
+      },
+      {
+        "goalID": 154802,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 64,
+        "goalGetterID": 22918,
+        "goalGetterName": "F. Chaïbi",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1346,
       "locationCity": "Frankfurt",
       "locationStadium": "Deutsche Bank Park"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 60100
   },
   {
     "matchID": 83262,
@@ -11348,11 +11714,15 @@
       "tla": null,
       "wikidataId": "Q15789"
     },
-    "lastUpdateDateTime": "2026-11-05T13:14:57.033",
+    "lastUpdateDateTime": "2026-12-06T01:11:43.38",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
-    "location": null,
+    "location": {
+      "locationID": 1905,
+      "locationCity": "Sinsheim",
+      "locationStadium": "SNP Arena"
+    },
     "numberOfViewers": null
   },
   {
@@ -11625,11 +11995,15 @@
       "tla": null,
       "wikidataId": "Q41420"
     },
-    "lastUpdateDateTime": "2026-11-05T13:17:25.16",
+    "lastUpdateDateTime": "2026-12-06T01:12:09.837",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
-    "location": null,
+    "location": {
+      "locationID": 478,
+      "locationCity": "Leipzig",
+      "locationStadium": "Red Bull Arena"
+    },
     "numberOfViewers": null
   },
   {
