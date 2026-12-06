@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-12-06T11:15:03Z",
+  "lastUpdated": "2026-12-06T11:30:04Z",
   "lineups": [
     {
       "homeTeam": "Malaga",
@@ -7919,6 +7919,105 @@
         },
         {
           "name": "Kylian Mbappé",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Getafe",
+      "awayTeam": "Valencia",
+      "dateTime": "2026-12-06T17:30:00Z",
+      "matchday": 15,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "David Soria",
+          "position": "Torwart"
+        },
+        {
+          "name": "Andres Garcia",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Saba Sazonov",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sebastián Boselli",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Zaid Romero",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Johan Mojica",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Orel Mangala",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ramon Terrats",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nemanja Gudelj",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Martin Satriano",
+          "position": "Angriff"
+        },
+        {
+          "name": "Borja Mayoral",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Stole Dimitrievski",
+          "position": "Torwart"
+        },
+        {
+          "name": "Arnau Martínez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Cesar Tarrega",
+          "position": "Abwehr"
+        },
+        {
+          "name": "José Copete",
+          "position": "Abwehr"
+        },
+        {
+          "name": "José Gayà",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Otorbi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pepelu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Filip Ugrinic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Arnaut Danjuma",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Harvey Elliott",
+          "position": "Angriff"
+        },
+        {
+          "name": "Hugo Duro",
           "position": "Angriff"
         }
       ]
