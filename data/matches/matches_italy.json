@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-12-06T12:44:16Z",
+  "lastUpdated": "2026-12-07T03:39:37Z",
   "matches": [
     {
       "matchday": 1,
@@ -1348,18 +1348,18 @@
       "homeTeam": "Genoa",
       "awayTeam": "Torino",
       "dateTime": "2026-12-06T11:30:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": true,
-      "liveScore": "1:1"
+      "score": "2:2",
+      "isFinished": true,
+      "isLive": false,
+      "liveScore": null
     },
     {
       "matchday": 14,
       "homeTeam": "Lazio",
       "awayTeam": "Atalanta",
       "dateTime": "2026-12-06T14:00:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "2:2",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
@@ -1368,8 +1368,8 @@
       "homeTeam": "Juventus",
       "awayTeam": "Udinese",
       "dateTime": "2026-12-06T17:00:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "4:0",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
@@ -1378,8 +1378,8 @@
       "homeTeam": "AC Milan",
       "awayTeam": "Parma",
       "dateTime": "2026-12-06T19:45:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "1:0",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
