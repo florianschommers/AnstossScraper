@@ -11327,16 +11327,51 @@
       "tla": null,
       "wikidataId": "Q41420"
     },
-    "lastUpdateDateTime": "2026-11-20T12:06:44.767",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-06T19:11:59.95",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132284,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132285,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154832,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 19,
+        "goalGetterID": 19545,
+        "goalGetterName": "S. Guirassy",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": ""
+      }
+    ],
     "location": {
       "locationID": 33,
       "locationCity": "Gelsenkirchen",
       "locationStadium": "Veltins Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 61531
   },
   {
     "matchID": 83263,
@@ -11370,16 +11405,129 @@
       "tla": null,
       "wikidataId": "Q4512"
     },
-    "lastUpdateDateTime": "2026-11-20T12:07:02.16",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-06T19:27:11.18",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132304,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 3,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132305,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 5,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 154848,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 13,
+        "goalGetterID": 24093,
+        "goalGetterName": "Francis Onyeka",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154852,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 19,
+        "goalGetterID": 23411,
+        "goalGetterName": "Noel Futkeu",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154856,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 41,
+        "goalGetterID": 23411,
+        "goalGetterName": "Noel Futkeu",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154879,
+        "scoreTeam1": 4,
+        "scoreTeam2": 0,
+        "matchMinute": 72,
+        "goalGetterID": 22975,
+        "goalGetterName": "M. Krattenmacher",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154883,
+        "scoreTeam1": 4,
+        "scoreTeam2": 1,
+        "matchMinute": 74,
+        "goalGetterID": 16686,
+        "goalGetterName": "D. Undav",
+        "scoringTeamId": 16,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154888,
+        "scoreTeam1": 4,
+        "scoreTeam2": 2,
+        "matchMinute": 76,
+        "goalGetterID": 24380,
+        "goalGetterName": "Dženan Pejcinovic",
+        "scoringTeamId": 16,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 154889,
+        "scoreTeam1": 5,
+        "scoreTeam2": 2,
+        "matchMinute": 79,
+        "goalGetterID": 27924,
+        "goalGetterName": "Lasse Günther",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1002,
       "locationCity": "Elversberg",
       "locationStadium": "Ursapharm-Arena an der Kaiserlinde"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 10000
   },
   {
     "matchID": 83269,
