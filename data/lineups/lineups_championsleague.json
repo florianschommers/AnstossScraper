@@ -1,7 +1,7 @@
 {
   "league": "championsleague",
   "season": "2027",
-  "lastUpdated": "2026-12-08T17:30:36Z",
+  "lastUpdated": "2026-12-08T17:45:34Z",
   "lineups": [
     {
       "homeTeam": "RC Lens",
@@ -6393,6 +6393,10 @@
       ],
       "awayLineup": [
         {
+          "name": "Stas Pokatilov",
+          "position": "Torwart"
+        },
+        {
           "name": "Steve Solvet",
           "position": "Abwehr"
         },
@@ -6431,10 +6435,6 @@
         {
           "name": "Akim Zedadka",
           "position": "Abwehr"
-        },
-        {
-          "name": "Stas Pokatilov",
-          "position": "Torwart"
         }
       ]
     },
