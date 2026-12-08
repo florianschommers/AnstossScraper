@@ -1,7 +1,7 @@
 {
   "league": "championsleague",
   "season": "2027",
-  "lastUpdated": "2026-12-08T18:46:14Z",
+  "lastUpdated": "2026-12-08T19:01:13Z",
   "lineups": [
     {
       "homeTeam": "RC Lens",
@@ -6831,6 +6831,303 @@
         {
           "name": "Mario Lemina",
           "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Paris St. Germain",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Zion Suzuki",
+          "position": "Torwart"
+        },
+        {
+          "name": "Victor Lindelöf",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Taylor Harwood-Bellis",
+          "position": "Abwehr"
+        },
+        {
+          "name": "John McGinn",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Boubacar Kamara",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nicolas Jackson",
+          "position": "Angriff"
+        },
+        {
+          "name": "Pau Torres",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ibrahim Mbaye",
+          "position": "Angriff"
+        },
+        {
+          "name": "Ian Maatsen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Leon Goretzka",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Johan Manzambi",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Matvei Safonov",
+          "position": "Torwart"
+        },
+        {
+          "name": "Achraf Hakimi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Illia Zabarnyi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ousmane Dembélé",
+          "position": "Angriff"
+        },
+        {
+          "name": "Maghnes Akliouche",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Vitinha",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Senny Mayulu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nuno Mendes",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Warren Zaïre-Emery",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Willian Pacho",
+          "position": "Abwehr"
+        },
+        {
+          "name": "João Neves",
+          "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "FC Bayern München",
+      "awayTeam": "Slavia Prag",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Sven Ulreich",
+          "position": "Torwart"
+        },
+        {
+          "name": "Dayot Upamecano",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Minjae Kim",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Joshua Kimmich",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tom Bischof",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luis Díaz",
+          "position": "Angriff"
+        },
+        {
+          "name": "Michael Olise",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hiroki Ito",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lennart Karl",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Josip Stanišić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Aleksandar Pavlović",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Jakub Markovič",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tomáš Holeš",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Zima",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ange N'Guessan",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Oskar Kubiak",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mubarak Suleiman",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Emmanuel Ayaosi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Michal Sadílek",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tomáš Vlček",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Wiktor Nowak",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "David Jurásek",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "AS Rom",
+      "awayTeam": "Sporting CP",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Mile Svilar",
+          "position": "Torwart"
+        },
+        {
+          "name": "Bryan Cristante",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Evan N'Dicka",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Donyell Malen",
+          "position": "Angriff"
+        },
+        {
+          "name": "Manu Koné",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matías Soulé",
+          "position": "Angriff"
+        },
+        {
+          "name": "Nahuel Molina",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mario Hermoso",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Leonardo Balerdi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Emanuele Lulli",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Rodrigo Mora",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Rui Silva",
+          "position": "Torwart"
+        },
+        {
+          "name": "Silas Andersen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sergi Altimira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maximiliano Araújo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Iván Fresneda",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Gonçalo Inácio",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luis Guilherme",
+          "position": "Angriff"
+        },
+        {
+          "name": "Ibrahima Ba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eduardo Felicíssimo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Issa Doumbia",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luis Suárez",
+          "position": "Angriff"
         }
       ]
     }
