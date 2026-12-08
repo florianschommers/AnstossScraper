@@ -1,7 +1,7 @@
 {
   "league": "championsleague",
   "season": "2027",
-  "lastUpdated": "2026-12-08T18:45:34Z",
+  "lastUpdated": "2026-12-08T18:46:14Z",
   "lineups": [
     {
       "homeTeam": "RC Lens",
@@ -6534,6 +6534,303 @@
         {
           "name": "Jerayno Schaken",
           "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "FC Barcelona",
+      "awayTeam": "Manchester City",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Joan García",
+          "position": "Torwart"
+        },
+        {
+          "name": "Pau Cubarsí",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Fermín López",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Raphinha",
+          "position": "Angriff"
+        },
+        {
+          "name": "Karim Adeyemi",
+          "position": "Angriff"
+        },
+        {
+          "name": "Rodri",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Anthony Gordon",
+          "position": "Angriff"
+        },
+        {
+          "name": "Gerard Martín",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dani Olmo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jules Koundé",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eric García",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Gianluigi Donnarumma",
+          "position": "Torwart"
+        },
+        {
+          "name": "Elliot Anderson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marc Guéhi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Iliman Ndiaye",
+          "position": "Angriff"
+        },
+        {
+          "name": "Erling Haaland",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jeremy Doku",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Enzo Fernández",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Joško Gvardiol",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matheus Nunes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ayyoub Bouaddi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Abdukodir Khusanov",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SSC Napoli ",
+      "awayTeam": "FC Brügge",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Vanja Milinković-Savić",
+          "position": "Torwart"
+        },
+        {
+          "name": "Benoît Badiashile",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Billy Gilmour",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Scott McTominay",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kevin De Bruyne",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rasmus Højlund",
+          "position": "Angriff"
+        },
+        {
+          "name": "Matteo Politano",
+          "position": "Angriff"
+        },
+        {
+          "name": "Giovanni Di Lorenzo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sam Beukema",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Leonardo Spinazzola",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noa Lang",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Yann Sommer",
+          "position": "Torwart"
+        },
+        {
+          "name": "Han-beom Lee",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nicolò Tresoldi",
+          "position": "Angriff"
+        },
+        {
+          "name": "Freddie Potts",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Carlos Forbs",
+          "position": "Angriff"
+        },
+        {
+          "name": "Cheveyo Tsawa",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hans Vanaken",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Brandon Mechele",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kyriani Sabbe",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Joaquin Seys",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Félix Lemaréchal",
+          "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "AEK Athen",
+      "awayTeam": "Galatasaray Istanbul",
+      "dateTime": "2026-12-08T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Thomas Strakosha",
+          "position": "Torwart"
+        },
+        {
+          "name": "Harold Moukoudi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Stavros Pilios",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dereck Kutesa",
+          "position": "Angriff"
+        },
+        {
+          "name": "Mijat Gaćinović",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luka Jović",
+          "position": "Angriff"
+        },
+        {
+          "name": "Lazaros Rota",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lovro Majer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Răzvan Marin",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Milán Vitális",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Filipe Relvas",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Uğurcan Çakır",
+          "position": "Torwart"
+        },
+        {
+          "name": "Ismail Jakobs",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Davinson Sánchez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Roland Sallai",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yunus Akgün",
+          "position": "Angriff"
+        },
+        {
+          "name": "Lucas Torreira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Abdülkerim Bardakcı",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Barış Alper Yılmaz",
+          "position": "Angriff"
+        },
+        {
+          "name": "Aleksei Batrakov",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Wilfried Singo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mario Lemina",
+          "position": "Mittelfeld"
         }
       ]
     }
