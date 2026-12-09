@@ -1,7 +1,7 @@
 {
   "league": "championsleague",
   "season": "2027",
-  "lastUpdated": "2026-12-09T16:30:39Z",
+  "lastUpdated": "2026-12-09T16:45:36Z",
   "lineups": [
     {
       "homeTeam": "RC Lens",
@@ -7227,6 +7227,105 @@
         {
           "name": "Trevoh Chalobah",
           "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Slovan Bratislava",
+      "awayTeam": "Shakhtar Donetsk",
+      "dateTime": "2026-12-09T17:45:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Aleksandar Popović",
+          "position": "Torwart"
+        },
+        {
+          "name": "Peter Pokorný",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rahim Ibrahim",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Artur Gajdoš",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nino Marcelli",
+          "position": "Angriff"
+        },
+        {
+          "name": "Kenan Bajrić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Svetozar Marković",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Suleiman Camara",
+          "position": "Angriff"
+        },
+        {
+          "name": "Adam Griger",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sandro Cruz",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Daiki Matsuoka",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Dmytro Riznyk",
+          "position": "Torwart"
+        },
+        {
+          "name": "Marlon Gomes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pedro Henrique",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vinícius Tobías",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Alaa Ghram",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mykola Matviyenko",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Oleh Ocheretko",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yehor Nazaryna",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alisson Santana",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luca Meirelles",
+          "position": "Angriff"
+        },
+        {
+          "name": "Gleiker Mendoza",
+          "position": "Mittelfeld"
         }
       ]
     }
