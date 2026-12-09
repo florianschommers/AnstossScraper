@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-12-07T22:52:59Z",
+  "lastUpdated": "2026-12-09T13:00:01Z",
   "lineups": [
     {
       "homeTeam": "Malaga",
@@ -8216,6 +8216,105 @@
         },
         {
           "name": "Chupete",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Athletic Club",
+      "dateTime": "2026-12-09T19:00:00Z",
+      "matchday": 15,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Emil Audero",
+          "position": "Torwart"
+        },
+        {
+          "name": "Iván Balliu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Florian Lejeune",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mujaid Sadick",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adrià Pedrosa",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Pedro Díaz",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pathé Ciss",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Unai López",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jorge de Frutos",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sergio Camello",
+          "position": "Angriff"
+        },
+        {
+          "name": "Alvaro Garcia",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Unai Simón",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jesús Areso",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yeray Álvarez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Aitor Paredes",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yuri Berchiche",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Iñigo Ruiz de Galarreta",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Benat Gerenabarrena",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robert Navarro",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Peio Urtasan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Álex Berenguer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Iñaki Williams",
           "position": "Angriff"
         }
       ]
