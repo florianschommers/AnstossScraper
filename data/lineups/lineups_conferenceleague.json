@@ -1,7 +1,7 @@
 {
   "league": "conferenceleague",
   "season": "2027",
-  "lastUpdated": "2026-12-10T18:46:28Z",
+  "lastUpdated": "2026-12-10T19:01:26Z",
   "lineups": [
     {
       "homeTeam": "Egnatia",
@@ -8175,10 +8175,6 @@
       ],
       "awayLineup": [
         {
-          "name": "Tomas Švedkauskas",
-          "position": "Torwart"
-        },
-        {
           "name": "Yukiyoshi Karashima",
           "position": "Mittelfeld"
         },
@@ -8209,6 +8205,10 @@
         {
           "name": "Joris Moutachy",
           "position": "Abwehr"
+        },
+        {
+          "name": "Tomas Švedkauskas",
+          "position": "Torwart"
         },
         {
           "name": "Lirim Kastrati",
@@ -8811,6 +8811,105 @@
         {
           "name": "Tolu Arokodare",
           "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Brighton",
+      "awayTeam": "Monaco",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 5,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Bart Verbruggen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jack Hinshelwood",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Georginio Rutter",
+          "position": "Angriff"
+        },
+        {
+          "name": "Pascal Gross",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chema Andrés",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ibrahim Osman",
+          "position": "Angriff"
+        },
+        {
+          "name": "Olivier Boscagli",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ferdi Kadıoğlu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yasin Ayari",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Michael Svoboda",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luka Vušković",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Lukas Hrádecký",
+          "position": "Torwart"
+        },
+        {
+          "name": "Vanderson",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jordan Teze",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Denis Zakaria",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lamine Camara",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Folarin Balogun",
+          "position": "Angriff"
+        },
+        {
+          "name": "Matthis Abline",
+          "position": "Angriff"
+        },
+        {
+          "name": "Christian Mawissa",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eric Dier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Flávio Nazinho",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Anis Soubeir",
+          "position": "Mittelfeld"
         }
       ]
     }
