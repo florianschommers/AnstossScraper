@@ -1,7 +1,7 @@
 {
   "league": "europaleague",
   "season": "2027",
-  "lastUpdated": "2026-12-10T18:31:18Z",
+  "lastUpdated": "2026-12-10T18:46:20Z",
   "lineups": [
     {
       "homeTeam": "Lech Poznan",
@@ -5940,6 +5940,699 @@
         {
           "name": "Lukas Kačavenda",
           "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Bayer 04 Leverkusen",
+      "awayTeam": "Besiktas Istanbul",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Mark Flekken",
+          "position": "Torwart"
+        },
+        {
+          "name": "Facundo Medina",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Loïc Badé",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Equi Fernández",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Afonso Moreira",
+          "position": "Angriff"
+        },
+        {
+          "name": "Edmond Tapsoba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Patrik Schick",
+          "position": "Angriff"
+        },
+        {
+          "name": "Guéla Doué",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nathan Tella",
+          "position": "Angriff"
+        },
+        {
+          "name": "Aleix García",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ibrahim Maza",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Alexander Nübel",
+          "position": "Torwart"
+        },
+        {
+          "name": "Salih Özcan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hyeongyu Oh",
+          "position": "Angriff"
+        },
+        {
+          "name": "Orkun Kökçü",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ernest Poku",
+          "position": "Angriff"
+        },
+        {
+          "name": "Leandro Trossard",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabio Miretti",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Taylan Bulut",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Rıdvan Yılmaz",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tiago Djaló",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Emirhan Topçu",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "AFC Bournemouth",
+      "awayTeam": "Viktoria Pilsen",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Michele Di Gregorio",
+          "position": "Torwart"
+        },
+        {
+          "name": "Lewis Cook",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Julio Soler",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Brooks",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ryan Christie",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "António Silva",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adam Smith",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Amine Adli",
+          "position": "Angriff"
+        },
+        {
+          "name": "Eli Junior Kroupi",
+          "position": "Angriff"
+        },
+        {
+          "name": "Álvaro Rodríguez",
+          "position": "Angriff"
+        },
+        {
+          "name": "Harold William",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Florian Wiegele",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tobiáš Pališčák",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Denis Vavro",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukáš Červ",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Merchas Doski",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Patrik Hrošovský",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christophe Kabongo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sampson Dweh",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Prince Adu",
+          "position": "Angriff"
+        },
+        {
+          "name": "Filip Prebsl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Amar Memić",
+          "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "FC Red Bull Salzburg",
+      "awayTeam": "Sparta Prag",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Christian Zawieschitzky",
+          "position": "Torwart"
+        },
+        {
+          "name": "Soumaila Diabate",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yorbe Vertessen",
+          "position": "Angriff"
+        },
+        {
+          "name": "Frans Krätzig",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bartosz Mazurek",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Karim Konaté",
+          "position": "Angriff"
+        },
+        {
+          "name": "Edmund Baidoo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Damir Redzic",
+          "position": "Angriff"
+        },
+        {
+          "name": "Leandro Morgalla",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Valentin Zabransky",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Anrie Chase",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Krisztián Hegyi",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tobias Guddal",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jonatan Braut Brunes",
+          "position": "Angriff"
+        },
+        {
+          "name": "John Mercado",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Andrew Irving",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sivert Mannsverk",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Loïc Mbe Soh",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ki-Jana Hoever",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Patrik Vydra",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jaroslav Zelený",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matěj Jurásek",
+          "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Lech Poznan",
+      "awayTeam": "Ferencváros Budapest",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Mateusz Lis",
+          "position": "Torwart"
+        },
+        {
+          "name": "Joel Pereira",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Gustav Berggren",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yannick Agnero",
+          "position": "Angriff"
+        },
+        {
+          "name": "Patrik Wålemark",
+          "position": "Angriff"
+        },
+        {
+          "name": "Leo Bengtsson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Michał Gurgul",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Allahyar Sayyadmaneshshiadeh",
+          "position": "Angriff"
+        },
+        {
+          "name": "Robert Gumny",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Radosław Murawski",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mateusz Skrzypczak",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Dénes Dibusz",
+          "position": "Torwart"
+        },
+        {
+          "name": "Nathan Zohoré",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ádám Nagy",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Attila Osváth",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Daniel Arzani",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kristoffer Zachariassen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marius Corbu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Cadu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matúš Bero",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Toon Raemaekers",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lenny Joseph",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Levski Sofia",
+      "awayTeam": "Lillestrøm SK",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Svetoslav Vutsov",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maicon",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Reinaldo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Marko Grujić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Armstrong Oko-Flex",
+          "position": "Angriff"
+        },
+        {
+          "name": "Everton Bala",
+          "position": "Angriff"
+        },
+        {
+          "name": "Mehdi Moubarik",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aldair Neves",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nikola Serafimov",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Serginho",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kristian Dimitrov",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Pontus Dahlberg",
+          "position": "Torwart"
+        },
+        {
+          "name": "Lars  Ranger",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Thomas Olsen",
+          "position": "Angriff"
+        },
+        {
+          "name": "Gustav Nyheim",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Camil Jebara",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Filip Ottosson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Seun Akanji",
+          "position": "Angriff"
+        },
+        {
+          "name": "Yaw Paintsil",
+          "position": "Angriff"
+        },
+        {
+          "name": "Ruben Gabrielsen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ylldren Ibrahimaj",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Stian Kristiansen",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Real Sociedad",
+      "awayTeam": "SC União Torreense",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Unai Marrero",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jon Gorrotxategi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Igor Zubeldia",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Beñat Turrientes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mikel Oyarzabal",
+          "position": "Angriff"
+        },
+        {
+          "name": "Gonçalo Guedes",
+          "position": "Angriff"
+        },
+        {
+          "name": "Takefusa Kubo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sergio Gómez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mamadou Sarr",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Héctor Fort",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Arsen Zakharyan",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Lucas Paes",
+          "position": "Torwart"
+        },
+        {
+          "name": "Volnei Feltes",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mohamed Ali Diadié",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Amine Oudrhiri",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dany Jean",
+          "position": "Angriff"
+        },
+        {
+          "name": "Álex Alfaro",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Manu Pozo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jorge Aguirre",
+          "position": "Angriff"
+        },
+        {
+          "name": "David Carneiro",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Javi Vázquez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "João Marques",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Benfica Lissabon",
+      "awayTeam": "OFI Kreta",
+      "dateTime": "2026-12-10T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Anatoliy Trubin",
+          "position": "Torwart"
+        },
+        {
+          "name": "Alessandro Circati",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Alexander Bah",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Fredrik Aursnes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Vangelis Pavlidis",
+          "position": "Angriff"
+        },
+        {
+          "name": "Andreas Schjelderup",
+          "position": "Angriff"
+        },
+        {
+          "name": "Gianluca Prestianni",
+          "position": "Angriff"
+        },
+        {
+          "name": "Samuel Dahl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Claudio Echeverri",
+          "position": "Angriff"
+        },
+        {
+          "name": "João Palhinha",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tomás Araújo",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Nikolaos Christogeorgos",
+          "position": "Torwart"
+        },
+        {
+          "name": "Krešimir Krizmanić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nikolaos Athanasiou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Konstantinos Kostoulas",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Zisis Karachalios",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aitor Cantalapiedra",
+          "position": "Angriff"
+        },
+        {
+          "name": "Taxiarchis Fountas",
+          "position": "Angriff"
+        },
+        {
+          "name": "Thanasis Androutsos",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christos Shelis",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Thiago Nuss",
+          "position": "Angriff"
+        },
+        {
+          "name": "Andreas Bouchalakis",
+          "position": "Mittelfeld"
         }
       ]
     }
