@@ -1,7 +1,7 @@
 {
   "league": "friendlies",
   "season": "2027",
-  "lastUpdated": "2026-12-09T06:52:39Z",
+  "lastUpdated": "2026-12-10T10:33:06Z",
   "matches": [
     {
       "matchday": 1,
@@ -3325,16 +3325,6 @@
     },
     {
       "matchday": 1,
-      "homeTeam": "Jordanien",
-      "awayTeam": "Indonesien",
-      "dateTime": "2026-11-13T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": true,
-      "liveScore": null
-    },
-    {
-      "matchday": 1,
       "homeTeam": "Singapur",
       "awayTeam": "Paraguay",
       "dateTime": "2026-11-13T12:00:00Z",
@@ -3391,6 +3381,16 @@
       "score": "3:0",
       "isFinished": true,
       "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 1,
+      "homeTeam": "Jordanien",
+      "awayTeam": "Indonesien",
+      "dateTime": "2026-11-13T18:00:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": true,
       "liveScore": null
     },
     {
@@ -3718,8 +3718,8 @@
       "homeTeam": "Peru",
       "awayTeam": "Panama",
       "dateTime": "2026-12-09T23:00:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "4:0",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
