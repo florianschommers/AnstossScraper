@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-06T22:52:58Z",
+  "lastUpdated": "2026-12-11T13:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -7127,6 +7127,105 @@
         },
         {
           "name": "Ermedin Demirović",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "FC Schalke 04",
+      "dateTime": "2026-12-11T19:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Daniel Fernandes",
+          "position": "Torwart"
+        },
+        {
+          "name": "Sebastiaan Bornauw",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mario Vuskovic",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jordan Torunarigha",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Zakaria El Ouahdi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Albert Grønbæk",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Martin Adeline",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nicolas Capaldo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "David Møller Wolfe",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Patson Daka",
+          "position": "Angriff"
+        },
+        {
+          "name": "Alexander Rossing Lelesiit",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Loris Karius",
+          "position": "Torwart"
+        },
+        {
+          "name": "Mertcan Ayhan",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nikola Katić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hasan Kurucay",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Robin Gosens",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Soufiane El-Faouzi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Janik Bachmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dejan Ljubicic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kenan Karaman",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adil Aouchiche",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moussa Sylla",
           "position": "Angriff"
         }
       ]
