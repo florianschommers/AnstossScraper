@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-11T22:52:50Z",
+  "lastUpdated": "2026-12-12T10:00:02Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -7226,6 +7226,402 @@
         },
         {
           "name": "Moussa Sylla",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "FC Augsburg",
+      "dateTime": "2026-12-12T14:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Alexander Meyer",
+          "position": "Torwart"
+        },
+        {
+          "name": "Kouakou Joane Gadou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Filippo Mane",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nico Schlotterbeck",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Julian Ryerson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Felix Nmecha",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Joey Veerman",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maximilian Beier",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jobe Bellingham",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fábio Silva",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Serhou Guirassy",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Finn Dahmen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Abdulay Juma Bah",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yannik Keitel",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Calvin Brackelmann",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marius Wolf",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Han-Noah Massengo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabian Rieder",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hennes Behrens",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Anton Kade",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robin Fellhauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rodrigo Ribeiro",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "1. FC Union Berlin",
+      "dateTime": "2026-12-12T14:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Dennis Seimen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Finn Jeltsch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luca Jaquez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ameen Al-Dakhil",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Josha Vagnoman",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Grischa Prömel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Angelo Stiller",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chris Führich",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bilal El Khannous",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ermedin Demirović",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dzenan Pejcinovic",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Frederik Rønnow",
+          "position": "Torwart"
+        },
+        {
+          "name": "Zeno Van Den Bosch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Leopold Querfeld",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tom Rothe",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Janik Haberer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Michel Aebischer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "András Schäfer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Derrick Kohn",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jeong Woo-yeong",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Andrej Ilic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Emmanuel Latte Lath",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "RB Leipzig",
+      "dateTime": "2026-12-12T14:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Marvin Schwabe",
+          "position": "Torwart"
+        },
+        {
+          "name": "Sebastian Sebulonsen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jahmai Simpson-Pusey",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luka Lochoshvili",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Borna Sosa",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jan Uwe Thielmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ísak Bergmann Jóhannesson",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Paul Okon-Engstler",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mikey Moore",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marius Bulter",
+          "position": "Angriff"
+        },
+        {
+          "name": "Said El Mala",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Maarten Vandevoordt",
+          "position": "Torwart"
+        },
+        {
+          "name": "Ridle Baku",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Willi Orbán",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Klostermann",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Raum",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Neil El Aynaoui",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ezechiel Banzuzi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Brajan Gruda",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christopher Nkunku",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Antonio Nusa",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Romulo",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "SV 07 Elversberg",
+      "dateTime": "2026-12-12T14:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Nahuel Noll",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tjark Lasse Scheller",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Felix Götze",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matt Hansen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Clemens Lippmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Santiago Castaneda",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tom Baack",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Oliver Batista Meier",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ruben Muller",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Stefano Marino",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Steffen Tigges",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Nicolas Kristof",
+          "position": "Torwart"
+        },
+        {
+          "name": "Luca Sirch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Finn Pinckert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maximilian Rohr",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lasse Gunther",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Felix Keidel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lukasz Poreba",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lukas Petkov",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Francis Onyeka",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tom Zimmerschied",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Noel Futkeu",
           "position": "Angriff"
         }
       ]
