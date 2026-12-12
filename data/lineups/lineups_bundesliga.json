@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-12T11:15:02Z",
+  "lastUpdated": "2026-12-12T11:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -7622,6 +7622,105 @@
         },
         {
           "name": "Noel Futkeu",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "Eintracht Frankfurt",
+      "dateTime": "2026-12-12T17:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Daniel Batz",
+          "position": "Torwart"
+        },
+        {
+          "name": "Kevin Diks",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Philipp Sander",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Fabio Chiarodia",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Joe Scally",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Florian Neuhaus",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Zento Uno",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jens Castrop",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kevin Stöger",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Wael Mohya",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Shuto Machino",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Noah Atubolu",
+          "position": "Torwart"
+        },
+        {
+          "name": "Nnamdi Collins",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jeremiaha Maluze",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lilian Brassier",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Elias Baum",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ansgar Knauff",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mario Götze",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Raphael Onyedika",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Can Uzun",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Younes Ebnoutalib",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jonathan Burkardt",
           "position": "Angriff"
         }
       ]
