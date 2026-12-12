@@ -12569,12 +12569,103 @@
       "tla": null,
       "wikidataId": "Q8466"
     },
-    "lastUpdateDateTime": "2026-11-05T16:30:09.11",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
+    "lastUpdateDateTime": "2026-12-11T20:26:03.583",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132652,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132653,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155477,
+        "scoreTeam1": 0,
+        "scoreTeam2": 0,
+        "matchMinute": null,
+        "goalGetterID": 0,
+        "goalGetterName": "",
+        "scoringTeamId": null,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155472,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 21,
+        "goalGetterID": 23991,
+        "goalGetterName": "Paul Joly",
+        "scoringTeamId": 76,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155473,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 45,
+        "goalGetterID": 18789,
+        "goalGetterName": "Stefano Russo",
+        "scoringTeamId": 83,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 155475,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 61,
+        "goalGetterID": 28617,
+        "goalGetterName": "D. Min",
+        "scoringTeamId": 83,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155492,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 90,
+        "goalGetterID": 142,
+        "goalGetterName": "Bitter",
+        "scoringTeamId": 76,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 836,
+      "locationCity": "Bielefeld",
+      "locationStadium": "SchücoArena"
+    },
+    "numberOfViewers": 25000
   },
   {
     "matchID": 83748,
@@ -12608,10 +12699,58 @@
       "tla": null,
       "wikidataId": "Q15786"
     },
-    "lastUpdateDateTime": "2026-11-05T16:31:09.337",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-11T20:24:25.557",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132672,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132673,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155490,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 88,
+        "goalGetterID": 20696,
+        "goalGetterName": "F. Michel",
+        "scoringTeamId": 78,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155491,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 90,
+        "goalGetterID": 22912,
+        "goalGetterName": "R. Lubach",
+        "scoringTeamId": 79,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
