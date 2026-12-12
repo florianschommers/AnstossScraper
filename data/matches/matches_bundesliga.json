@@ -11561,16 +11561,90 @@
       "tla": null,
       "wikidataId": "Q32494"
     },
-    "lastUpdateDateTime": "2026-11-30T18:37:29.09",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-11T22:24:45.097",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132680,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 3,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132681,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155501,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 10,
+        "goalGetterID": 18435,
+        "goalGetterName": "K. Karaman",
+        "scoringTeamId": 9,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155503,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 11,
+        "goalGetterID": 24076,
+        "goalGetterName": "M. Sylla",
+        "scoringTeamId": 9,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155525,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 49,
+        "goalGetterID": 16918,
+        "goalGetterName": "Hee-Chan Hwang",
+        "scoringTeamId": 9,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 155542,
+        "scoreTeam1": 1,
+        "scoreTeam2": 3,
+        "matchMinute": 83,
+        "goalGetterID": 18785,
+        "goalGetterName": "S. Bornauw",
+        "scoringTeamId": 100,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1030,
       "locationCity": "Hamburg",
       "locationStadium": "Volksparkstadion"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 57200
   },
   {
     "matchID": 83264,
@@ -12936,13 +13010,13 @@
   },
   {
     "matchID": 83298,
-    "matchDateTime": "2027-01-13T20:30:00",
+    "matchDateTime": "2027-01-14T20:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-13T19:30:00Z",
+    "matchDateTimeUTC": "2027-01-14T19:30:00Z",
     "group": {
       "groupName": "16. Spieltag",
       "groupOrderID": 16,
@@ -12966,7 +13040,7 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-05T13:25:05.993",
+    "lastUpdateDateTime": "2026-12-12T08:50:52.517",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
