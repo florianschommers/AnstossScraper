@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-12T18:30:34Z",
+  "lastUpdated": "2026-12-12T18:45:33Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -7622,6 +7622,105 @@
         },
         {
           "name": "Shio Fukuda",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Dynamo Dresden",
+      "awayTeam": "Energie Cottbus",
+      "dateTime": "2026-12-12T19:30:00Z",
+      "matchday": 15,
+      "phase": "15. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Lennart Grill",
+          "position": "Torwart"
+        },
+        {
+          "name": "Simon Straudi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Friedrich Muller",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nicolai Rapp",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jonas Sterner",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tobias Raschl",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robert Wagner",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ben Bobzien",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Niklas Hauptmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Patrice Covic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Vincent Vermeij",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Marcel Lotka",
+          "position": "Torwart"
+        },
+        {
+          "name": "Fousseny Max Doumbia",
+          "position": "Abwehr"
+        },
+        {
+          "name": "King Samuel Manu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ryan Malone",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Christian Kinsombi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leonardo Bittencourt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lukas Michelbrink",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Henry Rorig",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Justin Butler",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tolcay Cigerci",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dmytro Bogdanov",
           "position": "Angriff"
         }
       ]

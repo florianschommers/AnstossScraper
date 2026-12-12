@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-12T18:30:36Z",
+  "lastUpdated": "2026-12-12T18:45:36Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -7622,6 +7622,105 @@
         },
         {
           "name": "Franjo Ivanović",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Le Havre",
+      "awayTeam": "Le Mans",
+      "dateTime": "2026-12-12T19:45:00Z",
+      "matchday": 14,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Arnaud Bodart",
+          "position": "Torwart"
+        },
+        {
+          "name": "Djibril Ouziad",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ahmed Touba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vincent Sasso",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Elias Jelert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Rassoul Ndiaye",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ayumu Seko",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sota Nakamura",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kaito Mizuta",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hakim Dongopandji",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Josh Maja",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Nicolas Kocik",
+          "position": "Torwart"
+        },
+        {
+          "name": "Harold Voyer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Samuel Yohou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Rayan Bamba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lucas Bretelle",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Calodat",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Buades",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Daouda Traoré",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jean Vercruysse",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Louis Mafouta",
+          "position": "Angriff"
+        },
+        {
+          "name": "Dame Gueye",
           "position": "Angriff"
         }
       ]
