@@ -13229,10 +13229,110 @@
       "tla": null,
       "wikidataId": "Q162251"
     },
-    "lastUpdateDateTime": "2026-07-03T15:48:37.333",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-13T15:27:29.04",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132793,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132794,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155679,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 13,
+        "goalGetterID": 20084,
+        "goalGetterName": "B. Zivzivadze",
+        "scoringTeamId": 199,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155680,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 19,
+        "goalGetterID": 27988,
+        "goalGetterName": "Sean Klaiber",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155686,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 43,
+        "goalGetterID": 17664,
+        "goalGetterName": "P. Hofmann",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155690,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 70,
+        "goalGetterID": 24628,
+        "goalGetterName": "A. Vogt",
+        "scoringTeamId": 199,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155691,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 72,
+        "goalGetterID": 23988,
+        "goalGetterName": "C. Rasmussen",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155693,
+        "scoreTeam1": 4,
+        "scoreTeam2": 2,
+        "matchMinute": 82,
+        "goalGetterID": 18385,
+        "goalGetterName": "J. Mbom",
+        "scoringTeamId": 129,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -13268,10 +13368,58 @@
       "tla": null,
       "wikidataId": "Q101859"
     },
-    "lastUpdateDateTime": "2026-07-03T15:49:39.84",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-13T15:20:27.947",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132795,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132796,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155678,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 1,
+        "goalGetterID": 18525,
+        "goalGetterName": "F. Reese",
+        "scoringTeamId": 131,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155687,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 65,
+        "goalGetterID": 21361,
+        "goalGetterName": "A. Bernhardsson",
+        "scoringTeamId": 131,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -13307,9 +13455,30 @@
       "tla": null,
       "wikidataId": "Q6463"
     },
-    "lastUpdateDateTime": "2026-07-03T15:49:43.303",
-    "matchIsFinished": false,
-    "matchResults": [],
+    "lastUpdateDateTime": "2026-12-13T15:22:10.633",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132797,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132798,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
     "goals": [],
     "location": null,
     "numberOfViewers": null
