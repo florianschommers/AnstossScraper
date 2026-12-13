@@ -12302,10 +12302,97 @@
       "tla": null,
       "wikidataId": "Q106394"
     },
-    "lastUpdateDateTime": "2026-11-30T18:39:52.173",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-13T17:22:00.983",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132813,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 2,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132814,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 4,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155697,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 1,
+        "goalGetterID": 19187,
+        "goalGetterName": "R. Königsdörffer",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155698,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 8,
+        "goalGetterID": 18472,
+        "goalGetterName": "I. Matanovic",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155712,
+        "scoreTeam1": 1,
+        "scoreTeam2": 2,
+        "matchMinute": 35,
+        "goalGetterID": 18472,
+        "goalGetterName": "I. Matanovic",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155730,
+        "scoreTeam1": 1,
+        "scoreTeam2": 3,
+        "matchMinute": 79,
+        "goalGetterID": 28627,
+        "goalGetterName": "Niklas Beste",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155731,
+        "scoreTeam1": 1,
+        "scoreTeam2": 4,
+        "matchMinute": 86,
+        "goalGetterID": 24246,
+        "goalGetterName": "Y. Suzuki",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1533,
       "locationCity": "Mainz",
@@ -12345,9 +12432,30 @@
       "tla": null,
       "wikidataId": "Q15789"
     },
-    "lastUpdateDateTime": "2026-12-06T01:11:43.38",
+    "lastUpdateDateTime": "2026-12-13T17:33:59.557",
     "matchIsFinished": false,
-    "matchResults": [],
+    "matchResults": [
+      {
+        "resultID": 132839,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132840,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
     "goals": [],
     "location": {
       "locationID": 1905,
