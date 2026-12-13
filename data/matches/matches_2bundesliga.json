@@ -9499,19 +9499,6 @@
         "comment": null
       },
       {
-        "goalID": 152391,
-        "scoreTeam1": 2,
-        "scoreTeam2": 0,
-        "matchMinute": 47,
-        "goalGetterID": 18678,
-        "goalGetterName": "D. Zeefuik",
-        "scoringTeamId": 54,
-        "isPenalty": false,
-        "isOwnGoal": false,
-        "isOvertime": true,
-        "comment": null
-      },
-      {
         "goalID": 152392,
         "scoreTeam1": 2,
         "scoreTeam2": 1,
@@ -9522,6 +9509,19 @@
         "isPenalty": false,
         "isOwnGoal": false,
         "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 152391,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 47,
+        "goalGetterID": 18678,
+        "goalGetterName": "D. Zeefuik",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
         "comment": null
       }
     ],
@@ -12786,10 +12786,58 @@
       "tla": null,
       "wikidataId": "Q479351"
     },
-    "lastUpdateDateTime": "2026-11-05T16:31:22.67",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T15:00:01.867",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132699,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132700,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155545,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 6,
+        "goalGetterID": 27251,
+        "goalGetterName": "Jón Dagur Thorsteinsson",
+        "scoringTeamId": 54,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155557,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 44,
+        "goalGetterID": 19596,
+        "goalGetterName": "M. Papela",
+        "scoringTeamId": 118,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -12825,10 +12873,84 @@
       "tla": null,
       "wikidataId": "Q33748"
     },
-    "lastUpdateDateTime": "2026-11-05T16:31:30.5",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T14:53:42.663",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132701,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 4,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132702,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155548,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 15,
+        "goalGetterID": 23655,
+        "goalGetterName": "J. Therkelsen",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155550,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 32,
+        "goalGetterID": 19870,
+        "goalGetterName": "Phil Harres",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155552,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 35,
+        "goalGetterID": 19870,
+        "goalGetterName": "Phil Harres",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155556,
+        "scoreTeam1": 4,
+        "scoreTeam2": 0,
+        "matchMinute": 45,
+        "goalGetterID": 19870,
+        "goalGetterName": "Phil Harres",
+        "scoringTeamId": 104,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -12864,10 +12986,110 @@
       "tla": null,
       "wikidataId": "Q105853"
     },
-    "lastUpdateDateTime": "2026-11-05T16:31:38",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T14:59:59.48",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132703,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 4,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132704,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155549,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 17,
+        "goalGetterID": 23751,
+        "goalGetterName": "Y. Sturm",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155551,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 34,
+        "goalGetterID": 20711,
+        "goalGetterName": "R. Heußer",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155553,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 38,
+        "goalGetterID": 23751,
+        "goalGetterName": "Y. Sturm",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155554,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 40,
+        "goalGetterID": 24379,
+        "goalGetterName": "Shio Fukuda",
+        "scoringTeamId": 105,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155555,
+        "scoreTeam1": 4,
+        "scoreTeam2": 1,
+        "matchMinute": 41,
+        "goalGetterID": 18767,
+        "goalGetterName": "F. Flick",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155562,
+        "scoreTeam1": 4,
+        "scoreTeam2": 2,
+        "matchMinute": 72,
+        "goalGetterID": 23625,
+        "goalGetterName": "L. Egloff",
+        "scoringTeamId": 105,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -12903,11 +13125,76 @@
       "tla": null,
       "wikidataId": "Q107818"
     },
-    "lastUpdateDateTime": "2026-11-05T16:33:32.153",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
+    "lastUpdateDateTime": "2026-12-12T22:26:30.32",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132787,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132788,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155670,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 3,
+        "goalGetterID": 24313,
+        "goalGetterName": "S. Straudi",
+        "scoringTeamId": 177,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155671,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 10,
+        "goalGetterID": 27605,
+        "goalGetterName": "Patrice Covic",
+        "scoringTeamId": 177,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155673,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 83,
+        "goalGetterID": 19434,
+        "goalGetterName": "J. Lemmer",
+        "scoringTeamId": 177,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 2,
+      "locationCity": "Dresden",
+      "locationStadium": "Rudolf-Harbig-Stadion"
+    },
     "numberOfViewers": null
   },
   {
