@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-13T12:15:01Z",
+  "lastUpdated": "2026-12-13T12:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -7919,6 +7919,105 @@
         },
         {
           "name": "Noah Codjo-Evora",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SV Werder Bremen",
+      "awayTeam": "Bayer 04 Leverkusen",
+      "dateTime": "2026-12-13T18:30:00Z",
+      "matchday": 13,
+      "phase": "13. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Karl Hein",
+          "position": "Torwart"
+        },
+        {
+          "name": "Mick Schmetgens",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Amos Pieper",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marco Friedl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Oskar Wójcik",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ludovit Reis",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Youri Regeer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Eren Dinkçi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chuki",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marco Grüll",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Niclas Füllkrug",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Mark Flekken",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jarell Quansah",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Loïc Badé",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Edmond Tapsoba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Miguel Gutiérrez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Equi Fernández",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aleix García",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moussa Diaby",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ibrahim Maza",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Afonso Moreira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Michel Kofane",
           "position": "Angriff"
         }
       ]
