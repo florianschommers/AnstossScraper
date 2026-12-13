@@ -11678,16 +11678,116 @@
       "tla": null,
       "wikidataId": "Q15755"
     },
-    "lastUpdateDateTime": "2026-11-30T18:38:55.693",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T19:07:48.007",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132736,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 4,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132737,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155602,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 17,
+        "goalGetterID": 27942,
+        "goalGetterName": "A. Bah",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": true,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155603,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 27,
+        "goalGetterID": 24134,
+        "goalGetterName": "Fabio Silva",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155605,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 36,
+        "goalGetterID": 19605,
+        "goalGetterName": "F. Nmecha",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155610,
+        "scoreTeam1": 4,
+        "scoreTeam2": 0,
+        "matchMinute": 41,
+        "goalGetterID": 19545,
+        "goalGetterName": "S. Guirassy",
+        "scoringTeamId": 7,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155629,
+        "scoreTeam1": 4,
+        "scoreTeam2": 1,
+        "matchMinute": 46,
+        "goalGetterID": 24260,
+        "goalGetterName": "A. Kade",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155646,
+        "scoreTeam1": 4,
+        "scoreTeam2": 2,
+        "matchMinute": 69,
+        "goalGetterID": 627,
+        "goalGetterName": "F. Rieder",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 35,
       "locationCity": "Dortmund",
       "locationStadium": "Signal Iduna Park"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 81365
   },
   {
     "matchID": 83265,
@@ -11721,16 +11821,77 @@
       "tla": null,
       "wikidataId": "Q141971"
     },
-    "lastUpdateDateTime": "2026-11-30T18:38:17.36",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T19:08:12.927",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132738,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132739,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155607,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 37,
+        "goalGetterID": 18304,
+        "goalGetterName": "C. Führich",
+        "scoringTeamId": 16,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155645,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 65,
+        "goalGetterID": 23802,
+        "goalGetterName": "B. El Khannouss",
+        "scoringTeamId": 16,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155648,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 75,
+        "goalGetterID": 19310,
+        "goalGetterName": "T. Rothe",
+        "scoringTeamId": 80,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1493,
       "locationCity": "Stuttgart",
       "locationStadium": "MHP-Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 58500
   },
   {
     "matchID": 83270,
@@ -11764,16 +11925,103 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-30T18:38:36.62",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T19:08:30.593",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132740,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 3,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132741,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155598,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 5,
+        "goalGetterID": 28260,
+        "goalGetterName": "M. Moore",
+        "scoringTeamId": 65,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155604,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 32,
+        "goalGetterID": 28260,
+        "goalGetterName": "M. Moore",
+        "scoringTeamId": 65,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155606,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 36,
+        "goalGetterID": 21344,
+        "goalGetterName": "S. El Mala",
+        "scoringTeamId": 65,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155614,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 46,
+        "goalGetterID": 18529,
+        "goalGetterName": "C. Baumgartner",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 155647,
+        "scoreTeam1": 4,
+        "scoreTeam2": 1,
+        "matchMinute": 73,
+        "goalGetterID": 18787,
+        "goalGetterName": "R. Ache",
+        "scoringTeamId": 65,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 509,
       "locationCity": "Köln",
       "locationStadium": "RheinEnergieStadion "
     },
-    "numberOfViewers": null
+    "numberOfViewers": 50000
   },
   {
     "matchID": 83272,
@@ -11807,16 +12055,103 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-30T18:37:54.233",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-12T19:08:53.59",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132742,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 2,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132743,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 4,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155613,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 43,
+        "goalGetterID": 18969,
+        "goalGetterName": "L. Petkov",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155615,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 46,
+        "goalGetterID": 24093,
+        "goalGetterName": "Francis Onyeka",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 155630,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 49,
+        "goalGetterID": 23411,
+        "goalGetterName": "Noel Futkeu",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155631,
+        "scoreTeam1": 0,
+        "scoreTeam2": 4,
+        "matchMinute": 51,
+        "goalGetterID": 24093,
+        "goalGetterName": "Francis Onyeka",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155649,
+        "scoreTeam1": 1,
+        "scoreTeam2": 4,
+        "matchMinute": 81,
+        "goalGetterID": 23561,
+        "goalGetterName": "D. Zeitler",
+        "scoringTeamId": 31,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1482,
       "locationCity": "Paderborn",
       "locationStadium": "Home Deluxe Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 13895
   },
   {
     "matchID": 83268,
@@ -11850,16 +12185,90 @@
       "tla": null,
       "wikidataId": "Q38245"
     },
-    "lastUpdateDateTime": "2026-11-30T18:39:33.23",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-13T08:15:25.573",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132780,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132781,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155664,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 6,
+        "goalGetterID": 18655,
+        "goalGetterName": "F. Neuhaus",
+        "scoringTeamId": 87,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155666,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 36,
+        "goalGetterID": 23685,
+        "goalGetterName": "Younes Ebnoutalib",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155667,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 67,
+        "goalGetterID": 24912,
+        "goalGetterName": "W. Mohya",
+        "scoringTeamId": 87,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155668,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 79,
+        "goalGetterID": 28626,
+        "goalGetterName": "J. Maluze",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
-      "locationID": 32,
-      "locationCity": "Mönchengladbach",
-      "locationStadium": "Borussia Park"
+      "locationID": 1949,
+      "locationCity": "Gladbach",
+      "locationStadium": "ista-Borussia-Park"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 47200
   },
   {
     "matchID": 83267,
