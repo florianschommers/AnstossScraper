@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-12-13T10:45:05Z",
+  "lastUpdated": "2026-12-13T11:00:05Z",
   "lineups": [
     {
       "homeTeam": "Genoa",
@@ -9503,6 +9503,105 @@
         },
         {
           "name": "Che Adams",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Parma",
+      "awayTeam": "Fiorentina",
+      "dateTime": "2026-12-13T17:00:00Z",
+      "matchday": 15,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Giovanni Daffara",
+          "position": "Torwart"
+        },
+        {
+          "name": "Diego Carlos",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mariano Troilo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Abdoulaye Ndiaye",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Enrico Del Prato",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Nahuel Ordonez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hans Nicolussi Caviglia",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mandela Keita",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Emanuele Valeri",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nesta Elphege",
+          "position": "Angriff"
+        },
+        {
+          "name": "El Bilal Touré",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "David de Gea",
+          "position": "Torwart"
+        },
+        {
+          "name": "Alejandro Jimenez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Radu Drăgușin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luca Ranieri",
+          "position": "Abwehr"
+        },
+        {
+          "name": "João Mário",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Cher Ndour",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christ Ravynel Inao Oulai",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marco Brescianini",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Franco Mastantuono",
+          "position": "Angriff"
+        },
+        {
+          "name": "Mateo Pellegrino",
+          "position": "Angriff"
+        },
+        {
+          "name": "Pedro Gonçalves",
           "position": "Angriff"
         }
       ]
