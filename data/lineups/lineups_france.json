@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-13T19:01:07Z",
+  "lastUpdated": "2026-12-13T19:16:07Z",
   "lineups": [
     {
       "homeTeam": "Lens",
@@ -7935,7 +7935,11 @@
           "position": "Torwart"
         },
         {
-          "name": "Zachary Athekame",
+          "name": "Nicolás Tagliafico",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Moussa Niakhaté",
           "position": "Abwehr"
         },
         {
@@ -7943,50 +7947,42 @@
           "position": "Abwehr"
         },
         {
+          "name": "Abner Vinícius",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Corentin Tolisso",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Tanner Tessmann",
           "position": "Mittelfeld"
         },
         {
-          "name": "Ernest Nuamah",
-          "position": "Angriff"
-        },
-        {
-          "name": "Corentin Tolisso",
-          "position": "Angriff"
+          "name": "Zachary Athekame",
+          "position": "Mittelfeld"
         },
         {
           "name": "Keito Nakamura",
-          "position": "Angriff"
+          "position": "Mittelfeld"
         },
         {
-          "name": "Moussa Niakhaté",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Nicolás Tagliafico",
-          "position": "Abwehr"
+          "name": "Ernest Nuamah",
+          "position": "Mittelfeld"
         },
         {
           "name": "Khalis Merah",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Abner Vinícius",
-          "position": "Mittelfeld"
+          "position": "Angriff"
         }
       ],
       "awayLineup": [
         {
-          "name": "Amine Harit",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Igor Paixão",
-          "position": "Mittelfeld"
-        },
-        {
           "name": "Jeffrey De Lange",
           "position": "Torwart"
+        },
+        {
+          "name": "Ulisses Garcia",
+          "position": "Abwehr"
         },
         {
           "name": "CJ Egan-Riley",
@@ -7997,28 +7993,32 @@
           "position": "Abwehr"
         },
         {
-          "name": "Ulisses Garcia",
+          "name": "Timothy Weah",
           "position": "Abwehr"
         },
         {
-          "name": "Himad Abdelli",
+          "name": "Nnadi Tocukvu",
           "position": "Mittelfeld"
-        },
-        {
-          "name": "Amine Gouiri",
-          "position": "Angriff"
         },
         {
           "name": "Pierre-Emile Højbjerg",
           "position": "Mittelfeld"
         },
         {
-          "name": "Timothy Weah",
-          "position": "Abwehr"
+          "name": "Igor Paixão",
+          "position": "Mittelfeld"
         },
         {
-          "name": "Tochukwu Nadi",
+          "name": "Himad Abdelli",
           "position": "Mittelfeld"
+        },
+        {
+          "name": "Amine Harit",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Amine Gouiri",
+          "position": "Angriff"
         }
       ]
     }
