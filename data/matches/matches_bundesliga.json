@@ -12302,7 +12302,7 @@
       "tla": null,
       "wikidataId": "Q106394"
     },
-    "lastUpdateDateTime": "2026-12-13T17:22:00.983",
+    "lastUpdateDateTime": "2026-12-13T18:19:09.763",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -12398,7 +12398,7 @@
       "locationCity": "Mainz",
       "locationStadium": "Mewa Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 32200
   },
   {
     "matchID": 83266,
@@ -12432,14 +12432,14 @@
       "tla": null,
       "wikidataId": "Q15789"
     },
-    "lastUpdateDateTime": "2026-12-13T17:33:59.557",
-    "matchIsFinished": false,
+    "lastUpdateDateTime": "2026-12-13T19:22:22.97",
+    "matchIsFinished": true,
     "matchResults": [
       {
         "resultID": 132839,
         "resultName": "Halbzeit",
-        "pointsTeam1": 0,
-        "pointsTeam2": 0,
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
         "resultOrderID": 1,
         "resultTypeID": 1,
         "resultTypeKind": "HalfTime",
@@ -12448,21 +12448,74 @@
       {
         "resultID": 132840,
         "resultName": "Endergebnis",
-        "pointsTeam1": 0,
-        "pointsTeam2": 0,
+        "pointsTeam1": 3,
+        "pointsTeam2": 1,
         "resultOrderID": 2,
         "resultTypeID": 2,
         "resultTypeKind": "After90Minutes",
         "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
       }
     ],
-    "goals": [],
+    "goals": [
+      {
+        "goalID": 155739,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 19,
+        "goalGetterID": 19427,
+        "goalGetterName": "A. Hlozek",
+        "scoringTeamId": 175,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155740,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 29,
+        "goalGetterID": 826,
+        "goalGetterName": "N. Brown",
+        "scoringTeamId": 40,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155838,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 65,
+        "goalGetterID": 19427,
+        "goalGetterName": "A. Hlozek",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155844,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 85,
+        "goalGetterID": 20687,
+        "goalGetterName": "F. Asllani",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 1905,
       "locationCity": "Sinsheim",
       "locationStadium": "SNP Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 30150
   },
   {
     "matchID": 83271,
@@ -12496,16 +12549,77 @@
       "tla": null,
       "wikidataId": "Q104761"
     },
-    "lastUpdateDateTime": "2026-11-30T18:42:18.457",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-13T21:24:04.423",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 132874,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 132875,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 0,
+        "pointsTeam2": 3,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 155862,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 26,
+        "goalGetterID": 23576,
+        "goalGetterName": "C. Kofane",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155879,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 51,
+        "goalGetterID": 28268,
+        "goalGetterName": "A. Moreira",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 155883,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 88,
+        "goalGetterID": 19030,
+        "goalGetterName": "M. Tillman",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 36,
       "locationCity": "Bremen",
       "locationStadium": "Weserstadion"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 40157
   },
   {
     "matchID": 83273,
