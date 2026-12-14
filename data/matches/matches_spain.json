@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-12-13T18:37:12Z",
+  "lastUpdated": "2026-12-14T10:03:01Z",
   "matches": [
     {
       "matchday": 1,
@@ -1598,18 +1598,18 @@
       "homeTeam": "Real Sociedad",
       "awayTeam": "Getafe",
       "dateTime": "2026-12-13T17:30:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": true,
-      "liveScore": "1:0"
+      "score": "2:0",
+      "isFinished": true,
+      "isLive": false,
+      "liveScore": null
     },
     {
       "matchday": 16,
       "homeTeam": "Real Madrid",
       "awayTeam": "Osasuna",
       "dateTime": "2026-12-13T20:00:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "5:0",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },

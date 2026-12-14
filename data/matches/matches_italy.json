@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-12-13T18:37:12Z",
+  "lastUpdated": "2026-12-14T10:03:02Z",
   "matches": [
     {
       "matchday": 1,
@@ -1468,18 +1468,18 @@
       "homeTeam": "Parma",
       "awayTeam": "Fiorentina",
       "dateTime": "2026-12-13T17:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": true,
-      "liveScore": "1:0"
+      "score": "1:0",
+      "isFinished": true,
+      "isLive": false,
+      "liveScore": null
     },
     {
       "matchday": 15,
       "homeTeam": "Napoli",
       "awayTeam": "AC Milan",
       "dateTime": "2026-12-13T19:45:00Z",
-      "score": null,
-      "isFinished": false,
+      "score": "1:1",
+      "isFinished": true,
       "isLive": false,
       "liveScore": null
     },
