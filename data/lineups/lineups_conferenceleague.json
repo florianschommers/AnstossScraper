@@ -1,7 +1,7 @@
 {
   "league": "conferenceleague",
   "season": "2027",
-  "lastUpdated": "2026-12-17T18:46:03Z",
+  "lastUpdated": "2026-12-17T19:01:04Z",
   "lineups": [
     {
       "homeTeam": "Egnatia",
@@ -8921,10 +8921,6 @@
       "phase": "gruppenphase",
       "homeLineup": [
         {
-          "name": "Tomas Švedkauskas",
-          "position": "Torwart"
-        },
-        {
           "name": "Anton Tolordava",
           "position": "Abwehr"
         },
@@ -8959,6 +8955,10 @@
         {
           "name": "Joris Moutachy",
           "position": "Abwehr"
+        },
+        {
+          "name": "Tomas Švedkauskas",
+          "position": "Torwart"
         },
         {
           "name": "Rokas Lekiatas",
@@ -10197,6 +10197,501 @@
         {
           "name": "Tom Pettersson",
           "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "CSKA Sofia",
+      "awayTeam": "Thun",
+      "dateTime": "2026-12-17T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Fedor Lapoukhov",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tamimou Ouorou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dinis Almeida",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jean-Philippe Gbamin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bruno Jordão",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maks Ebong",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Stefano Sensi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leandro Godoy",
+          "position": "Angriff"
+        },
+        {
+          "name": "Angelo Martino",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ioannis Pittas",
+          "position": "Angriff"
+        },
+        {
+          "name": "Facundo Rodrigues",
+          "position": "Abwehr"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Tim Spycher",
+          "position": "Torwart"
+        },
+        {
+          "name": "Nicolas Bürgy",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Furkan Dursun",
+          "position": "Angriff"
+        },
+        {
+          "name": "Nassim Zoukit",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Patrik Kristal",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Justin Roth",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tom Strannegård",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Riccardo Braschi",
+          "position": "Angriff"
+        },
+        {
+          "name": "Marco Bürki",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nico Maier",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabio Fehr",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Borac",
+      "awayTeam": "Riga",
+      "dateTime": "2026-12-17T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Mladen Jurkas",
+          "position": "Torwart"
+        },
+        {
+          "name": "Abel Pascual",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Branimir Cipetić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Siniša Saničanin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Vuković",
+          "position": "Angriff"
+        },
+        {
+          "name": "Amer Hiroš",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Omar Sijaric",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Miloš Jojić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Erik Riđan",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ante Roguljić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matej Deket",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Kenan Pirić",
+          "position": "Torwart"
+        },
+        {
+          "name": "Orlando Galo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Karl Wassom",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Iago Siqueira",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Samuel Pedro",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Andrés Salazar",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Muhammed Badamosi",
+          "position": "Angriff"
+        },
+        {
+          "name": "Meissa Diop",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maksims Toņiševs",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Paulo Eduardo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ahmed Ankrah",
+          "position": "Mittelfeld"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Twente",
+      "awayTeam": "Kairat Almaty",
+      "dateTime": "2026-12-17T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Joël Drommel",
+          "position": "Torwart"
+        },
+        {
+          "name": "Michal Rosiak",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Robin Pröpper",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ramiz Zerrouki",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marko Pjaca",
+          "position": "Angriff"
+        },
+        {
+          "name": "Daouda Weidmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Younes Taha",
+          "position": "Angriff"
+        },
+        {
+          "name": "Stav Lemkin",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Krzysztof Kurowski",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Vennegoor of Hesselink",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sondre Ørjasæter",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Temirlan Anarbekov",
+          "position": "Torwart"
+        },
+        {
+          "name": "Luís Mata",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Damir Kassabulat",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Edmilson",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jaakko Oksanen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aleksandr Martynovich",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Azamat Tuyakbayev",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Oiva Jukkola",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gustavo Mendonça",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alexandr Mrynskiy",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Alexandr Shirobokov",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Panathinaikos",
+      "awayTeam": "Brighton",
+      "dateTime": "2026-12-17T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Iñaki Peña",
+          "position": "Torwart"
+        },
+        {
+          "name": "Davide Calabria",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Stefan de Vrij",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adriano Jagušić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Erik Palmer-Brown",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vicente Taborda",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Imran Louza",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Facundo Pellistri",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Victor Kristiansen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kings Kangwa",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Elmin Rastoder",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Bart Verbruggen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jaouen Hadjam",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Georginio Rutter",
+          "position": "Angriff"
+        },
+        {
+          "name": "Pascal Gross",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chema Andrés",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ibrahim Osman",
+          "position": "Angriff"
+        },
+        {
+          "name": "Charalampos Kostoulas",
+          "position": "Angriff"
+        },
+        {
+          "name": "Costinha",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Olivier Boscagli",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yasin Ayari",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luka Vušković",
+          "position": "Abwehr"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Braga",
+      "awayTeam": "Egnatia",
+      "dateTime": "2026-12-17T20:00:00Z",
+      "matchday": 6,
+      "phase": "gruppenphase",
+      "homeLineup": [
+        {
+          "name": "Bernardo Fontes",
+          "position": "Torwart"
+        },
+        {
+          "name": "Victor Gómez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Diogo Travassos",
+          "position": "Abwehr"
+        },
+        {
+          "name": "João Moutinho",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pau Víctor",
+          "position": "Angriff"
+        },
+        {
+          "name": "Jovan Milošević",
+          "position": "Angriff"
+        },
+        {
+          "name": "Ricardo Horta",
+          "position": "Angriff"
+        },
+        {
+          "name": "Sergio Barcia",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bright Arrey-Mbi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jean-Baptiste Gorby",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gabri Martínez",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Mario Dajsinani",
+          "position": "Torwart"
+        },
+        {
+          "name": "Daniel Adjessa",
+          "position": "Angriff"
+        },
+        {
+          "name": "Albano Aleksi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fernando Medeiros",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alessandro Albanese",
+          "position": "Angriff"
+        },
+        {
+          "name": "Karim Loukili",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Guillem Jaime",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Numan Ajetovikj",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Andrey Yago",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eneo Bitri",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ildi Gruda",
+          "position": "Angriff"
         }
       ]
     }
