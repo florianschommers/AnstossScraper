@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-18T16:45:26Z",
+  "lastUpdated": "2026-12-18T17:00:26Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8034,11 +8034,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Tim Janisch",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Alexios Kalogeropoulos",
+          "name": "Eric Porstner",
           "position": "Abwehr"
         },
         {
@@ -8046,19 +8042,23 @@
           "position": "Abwehr"
         },
         {
-          "name": "Eric Porstner",
+          "name": "Alexios Kalogeropoulos",
           "position": "Abwehr"
         },
         {
-          "name": "Adam Markhiev",
+          "name": "Tim Janisch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Marc Kornwachs Barjuan",
           "position": "Mittelfeld"
         },
         {
-          "name": "Marc Kornwachs",
+          "name": "Adam Markhiyev",
           "position": "Mittelfeld"
         },
         {
-          "name": "Rayan Ghrieb",
+          "name": "Rafael Lubach",
           "position": "Mittelfeld"
         },
         {
@@ -8066,7 +8066,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Rafael Lubach",
+          "name": "Rayan Ghrieb",
           "position": "Mittelfeld"
         },
         {
@@ -8080,7 +8080,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Robin Fabinski",
+          "name": "Niklas Wiemann",
           "position": "Abwehr"
         },
         {
@@ -8088,15 +8088,11 @@
           "position": "Abwehr"
         },
         {
-          "name": "Niklas Wiemann",
+          "name": "Robin Fabinski",
           "position": "Abwehr"
         },
         {
-          "name": "Patrick Kammerbauer",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Adrian Beck",
+          "name": "Jonathan Gomez",
           "position": "Mittelfeld"
         },
         {
@@ -8104,11 +8100,11 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Jonathan Gomez",
+          "name": "Adrian Beck",
           "position": "Mittelfeld"
         },
         {
-          "name": "Ismail Badjie",
+          "name": "Patrick Kammerbauer",
           "position": "Mittelfeld"
         },
         {
@@ -8116,7 +8112,110 @@
           "position": "Mittelfeld"
         },
         {
+          "name": "Ismail Badjie",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Robin Meissner",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Energie Cottbus",
+      "awayTeam": "Holstein Kiel",
+      "dateTime": "2026-12-18T17:30:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Marcel Lotka",
+          "position": "Torwart"
+        },
+        {
+          "name": "Axel Borgmann",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tim Campulka",
+          "position": "Abwehr"
+        },
+        {
+          "name": "King Samuel Manu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Henry Rorig",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Michelbrink",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leonardo Bittencourt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Kinsombi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jannis Boziaris",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Justin Butler",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dmytro Bogdanov",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Timon Weiner",
+          "position": "Torwart"
+        },
+        {
+          "name": "Leon Parduzi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noah Haubjerg Ellegaard Madsen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hiroki Sekine",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lasse Rosenboom",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jonas Therkelsen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Guillermo Balzi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sebastian Schonlau",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kasper Davidsen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gyan de Regt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Phil Harres",
           "position": "Angriff"
         }
       ]
