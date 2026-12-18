@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-13T20:16:04Z",
+  "lastUpdated": "2026-12-18T16:30:26Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8018,6 +8018,105 @@
         },
         {
           "name": "Martijn Kaars",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "1. FC Nürnberg",
+      "awayTeam": "VfL Osnabrück",
+      "dateTime": "2026-12-18T17:30:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Jan-Marc Reichert",
+          "position": "Torwart"
+        },
+        {
+          "name": "Tim Janisch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Alexios Kalogeropoulos",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mikayil Faye",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eric Porstner",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adam Markhiev",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marc Kornwachs",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rayan Ghrieb",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Julian Justvan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rafael Lubach",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sigurd Haugen",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Jonas Krumrey",
+          "position": "Torwart"
+        },
+        {
+          "name": "Robin Fabinski",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jannik Müller",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Niklas Wiemann",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Patrick Kammerbauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adrian Beck",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leon Flach",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jonathan Gomez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ismail Badjie",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leon Opitz",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Robin Meissner",
           "position": "Angriff"
         }
       ]
