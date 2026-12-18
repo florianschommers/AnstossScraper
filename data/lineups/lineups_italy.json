@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-12-18T13:30:01Z",
+  "lastUpdated": "2026-12-18T13:45:01Z",
   "lineups": [
     {
       "homeTeam": "Genoa",
@@ -9998,6 +9998,105 @@
         },
         {
           "name": "Mattia Zaccagni",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Lecce",
+      "awayTeam": "Inter",
+      "dateTime": "2026-12-18T19:45:00Z",
+      "matchday": 16,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Wladimiro Falcone",
+          "position": "Torwart"
+        },
+        {
+          "name": "Danilo Filipe Melo Veiga",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jamil Siebert",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tiago Gabriel",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Antonino Gallo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lassana Coulibaly",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Oumar Ngom",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Youssef Maleh",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Konan N’Dri",
+          "position": "Angriff"
+        },
+        {
+          "name": "Willem Geubbels",
+          "position": "Angriff"
+        },
+        {
+          "name": "Joël Monteiro",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Josep Martínez",
+          "position": "Torwart"
+        },
+        {
+          "name": "Yann Bisseck",
+          "position": "Abwehr"
+        },
+        {
+          "name": "John Stones",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Manuel Akanji",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Benjamin Pavard",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nicolò Barella",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aleksandar Stankovic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Petar Sučić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Federico Dimarco",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Francesco Pio Esposito",
+          "position": "Angriff"
+        },
+        {
+          "name": "Lautaro Martínez",
           "position": "Angriff"
         }
       ]
