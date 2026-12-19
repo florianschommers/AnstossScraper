@@ -1,7 +1,7 @@
 {
   "league": "euroqualifying",
   "season": "2027",
-  "lastUpdated": "2026-12-18T01:35:42Z",
+  "lastUpdated": "2026-12-19T01:27:03Z",
   "matches": [
     {
       "matchday": 1,
@@ -159,6 +159,17 @@
     },
     {
       "matchday": 2,
+      "homeTeam": "Österreich",
+      "awayTeam": "Moldau",
+      "dateTime": "2027-03-29T16:00:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null,
+      "phase": "Qualifikationsrunde"
+    },
+    {
+      "matchday": 2,
       "homeTeam": "Gibraltar",
       "awayTeam": "Kosovo",
       "dateTime": "2027-03-29T18:45:00Z",
@@ -227,17 +238,6 @@
       "matchday": 2,
       "homeTeam": "Ukraine",
       "awayTeam": "Griechenland",
-      "dateTime": "2027-03-29T18:45:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null,
-      "phase": "Qualifikationsrunde"
-    },
-    {
-      "matchday": 2,
-      "homeTeam": "Österreich",
-      "awayTeam": "Moldau",
       "dateTime": "2027-03-29T18:45:00Z",
       "score": null,
       "isFinished": false,
