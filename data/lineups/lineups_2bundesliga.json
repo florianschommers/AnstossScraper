@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-19T18:46:06Z",
+  "lastUpdated": "2026-12-19T19:01:06Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8513,6 +8513,105 @@
         },
         {
           "name": "Jannik Rochelt",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "1. FC Magdeburg",
+      "dateTime": "2026-12-19T19:30:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Timo Horn",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maximilian Wittek",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Karol Mets",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Michael Steinwender",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sean Klaiber",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jean-Manuel Mbom",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Enis Cokaj",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christian Rasmussen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Koji Miyoshi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jarne Steuckers",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Philipp Hofmann",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Dominik Reimann",
+          "position": "Torwart"
+        },
+        {
+          "name": "Alexander Nollenberger",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Anselmo Garcia MacNulty",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Tobias Muller",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Herbert Bockhorn",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Falko Michel",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moritz Kwarteng",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luka Hyryläinen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Baris Atik",
+          "position": "Angriff"
+        },
+        {
+          "name": "Mateusz Zukowski",
+          "position": "Angriff"
+        },
+        {
+          "name": "Emmanuel Iyoha",
           "position": "Angriff"
         }
       ]
