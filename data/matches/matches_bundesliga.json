@@ -12653,7 +12653,7 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-12-18T22:22:26.783",
+    "lastUpdateDateTime": "2026-12-19T15:40:23.253",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -12706,7 +12706,7 @@
       }
     ],
     "location": null,
-    "numberOfViewers": null
+    "numberOfViewers": 75024
   },
   {
     "matchID": 83275,
@@ -12740,12 +12740,103 @@
       "tla": null,
       "wikidataId": "Q38245"
     },
-    "lastUpdateDateTime": "2026-07-03T08:24:52.643",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
+    "lastUpdateDateTime": "2026-12-19T17:33:23.953",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133075,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133076,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 4,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156164,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 11,
+        "goalGetterID": 28268,
+        "goalGetterName": "A. Moreira",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156197,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 82,
+        "goalGetterID": 18331,
+        "goalGetterName": "P. Schick",
+        "scoringTeamId": 6,
+        "isPenalty": true,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156198,
+        "scoreTeam1": 3,
+        "scoreTeam2": 0,
+        "matchMinute": 88,
+        "goalGetterID": 28268,
+        "goalGetterName": "A. Moreira",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156199,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 90,
+        "goalGetterID": 28694,
+        "goalGetterName": "M. Pimpong",
+        "scoringTeamId": 91,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156200,
+        "scoreTeam1": 4,
+        "scoreTeam2": 1,
+        "matchMinute": 93,
+        "goalGetterID": 20868,
+        "goalGetterName": "N. Tella",
+        "scoringTeamId": 6,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 28,
+      "locationCity": "Leverkusen",
+      "locationStadium": "BayArena"
+    },
+    "numberOfViewers": 30210
   },
   {
     "matchID": 83277,
@@ -12779,12 +12870,103 @@
       "tla": null,
       "wikidataId": "Q160532"
     },
-    "lastUpdateDateTime": "2026-07-03T08:25:18.517",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
+    "lastUpdateDateTime": "2026-12-19T17:23:02.503",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133073,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133074,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156166,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 20,
+        "goalGetterID": 19135,
+        "goalGetterName": "S. Tigges",
+        "scoringTeamId": 31,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156181,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 62,
+        "goalGetterID": 18815,
+        "goalGetterName": "M. Gregoritsch",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156193,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 71,
+        "goalGetterID": 23538,
+        "goalGetterName": "Jano ter Horst",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": true,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156194,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 75,
+        "goalGetterID": 23130,
+        "goalGetterName": "A. Claude-Maurice",
+        "scoringTeamId": 95,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156196,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 82,
+        "goalGetterID": 18446,
+        "goalGetterName": "M. Pieringer",
+        "scoringTeamId": 31,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 1029,
+      "locationCity": "Augsburg",
+      "locationStadium": "WWK Arena"
+    },
+    "numberOfViewers": 28664
   },
   {
     "matchID": 83278,
@@ -12818,12 +13000,90 @@
       "tla": null,
       "wikidataId": "Q104770"
     },
-    "lastUpdateDateTime": "2026-07-03T08:25:28.57",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
+    "lastUpdateDateTime": "2026-12-19T17:22:53.733",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133071,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133072,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156160,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 4,
+        "goalGetterID": 18976,
+        "goalGetterName": "P. Tietz",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156165,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 11,
+        "goalGetterID": 19109,
+        "goalGetterName": "S. Posch",
+        "scoringTeamId": 81,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156167,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 21,
+        "goalGetterID": 21344,
+        "goalGetterName": "S. El Mala",
+        "scoringTeamId": 65,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156187,
+        "scoreTeam1": 2,
+        "scoreTeam2": 2,
+        "matchMinute": 65,
+        "goalGetterID": 28062,
+        "goalGetterName": "S. Sebulonsen",
+        "scoringTeamId": 65,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 1533,
+      "locationCity": "Mainz",
+      "locationStadium": "Mewa Arena"
+    },
+    "numberOfViewers": 33305
   },
   {
     "matchID": 83281,
@@ -12857,12 +13117,64 @@
       "tla": null,
       "wikidataId": "Q51974"
     },
-    "lastUpdateDateTime": "2026-07-03T08:25:54.49",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
+    "lastUpdateDateTime": "2026-12-19T17:24:35.867",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133078,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133079,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156172,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 49,
+        "goalGetterID": 23262,
+        "goalGetterName": "A. Grønbæk",
+        "scoringTeamId": 100,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156173,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 52,
+        "goalGetterID": 24093,
+        "goalGetterName": "Francis Onyeka",
+        "scoringTeamId": 198,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
+    "location": {
+      "locationID": 1002,
+      "locationCity": "Elversberg",
+      "locationStadium": "Ursapharm-Arena an der Kaiserlinde"
+    },
+    "numberOfViewers": 9307
   },
   {
     "matchID": 83274,
@@ -12896,16 +13208,64 @@
       "tla": null,
       "wikidataId": "Q41420"
     },
-    "lastUpdateDateTime": "2026-12-06T01:12:09.837",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-19T20:24:32.69",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133097,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133098,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156201,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 10,
+        "goalGetterID": 18782,
+        "goalGetterName": "C. Nkunku",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156203,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 81,
+        "goalGetterID": 18782,
+        "goalGetterName": "C. Nkunku",
+        "scoringTeamId": 1635,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": {
       "locationID": 478,
       "locationCity": "Leipzig",
       "locationStadium": "Red Bull Arena"
     },
-    "numberOfViewers": null
+    "numberOfViewers": 47800
   },
   {
     "matchID": 83276,
@@ -14429,77 +14789,38 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83318,
-    "matchDateTime": "2027-01-30T15:30:00",
+    "matchID": 83322,
+    "matchDateTime": "2027-01-29T20:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-30T14:30:00Z",
+    "matchDateTimeUTC": "2027-01-29T19:30:00Z",
     "group": {
       "groupName": "19. Spieltag",
       "groupOrderID": 19,
       "groupID": 50651
     },
     "team1": {
-      "teamId": 40,
-      "teamName": "FC Bayern München",
-      "shortName": "Bayern",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "teamId": 95,
+      "teamName": "FC Augsburg",
+      "shortName": "Augsburg",
+      "teamIconUrl": "https://i.imgur.com/sdE62e2.png",
       "teamGroupName": null,
       "tla": null,
-      "wikidataId": "Q15789"
+      "wikidataId": "Q15755"
     },
     "team2": {
-      "teamId": 9,
-      "teamName": "FC Schalke 04",
-      "shortName": "S04",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "teamId": 91,
+      "teamName": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
       "teamGroupName": null,
       "tla": null,
-      "wikidataId": "Q32494"
+      "wikidataId": "Q38245"
     },
-    "lastUpdateDateTime": "2026-07-03T08:45:06.497",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83319,
-    "matchDateTime": "2027-01-30T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-30T14:30:00Z",
-    "group": {
-      "groupName": "19. Spieltag",
-      "groupOrderID": 19,
-      "groupID": 50651
-    },
-    "team1": {
-      "teamId": 7,
-      "teamName": "Borussia Dortmund",
-      "shortName": "Dortmund",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q41420"
-    },
-    "team2": {
-      "teamId": 175,
-      "teamName": "TSG Hoffenheim",
-      "shortName": "Hoffenheim",
-      "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "lastUpdateDateTime": "2026-07-03T08:45:16.92",
+    "lastUpdateDateTime": "2026-12-19T17:32:53.217",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -14585,45 +14906,6 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83322,
-    "matchDateTime": "2027-01-30T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-30T14:30:00Z",
-    "group": {
-      "groupName": "19. Spieltag",
-      "groupOrderID": 19,
-      "groupID": 50651
-    },
-    "team1": {
-      "teamId": 95,
-      "teamName": "FC Augsburg",
-      "shortName": "Augsburg",
-      "teamIconUrl": "https://i.imgur.com/sdE62e2.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q15755"
-    },
-    "team2": {
-      "teamId": 91,
-      "teamName": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q38245"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:46:17.803",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
     "matchID": 83323,
     "matchDateTime": "2027-01-30T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
@@ -14656,84 +14938,6 @@
       "wikidataId": "Q51974"
     },
     "lastUpdateDateTime": "2026-07-03T08:46:25.503",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83324,
-    "matchDateTime": "2027-01-30T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-30T14:30:00Z",
-    "group": {
-      "groupName": "19. Spieltag",
-      "groupOrderID": 19,
-      "groupID": 50651
-    },
-    "team1": {
-      "teamId": 80,
-      "teamName": "1. FC Union Berlin",
-      "shortName": "Union Berlin",
-      "teamIconUrl": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q141971"
-    },
-    "team2": {
-      "teamId": 6,
-      "teamName": "Bayer 04 Leverkusen",
-      "shortName": "Leverkusen",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q104761"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:46:37.203",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83325,
-    "matchDateTime": "2027-01-30T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-01-30T14:30:00Z",
-    "group": {
-      "groupName": "19. Spieltag",
-      "groupOrderID": 19,
-      "groupID": 50651
-    },
-    "team1": {
-      "teamId": 65,
-      "teamName": "1. FC Köln",
-      "shortName": "Köln",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q104770"
-    },
-    "team2": {
-      "teamId": 16,
-      "teamName": "VfB Stuttgart",
-      "shortName": "Stuttgart",
-      "teamIconUrl": "https://i.imgur.com/v0tkpNx.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q4512"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:46:45.153",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -14780,18 +14984,18 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83327,
-    "matchDateTime": "2027-02-06T15:30:00",
+    "matchID": 83318,
+    "matchDateTime": "2027-01-30T18:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-06T14:30:00Z",
+    "matchDateTimeUTC": "2027-01-30T17:30:00Z",
     "group": {
-      "groupName": "20. Spieltag",
-      "groupOrderID": 20,
-      "groupID": 50652
+      "groupName": "19. Spieltag",
+      "groupOrderID": 19,
+      "groupID": 50651
     },
     "team1": {
       "teamId": 40,
@@ -14803,15 +15007,171 @@
       "wikidataId": "Q15789"
     },
     "team2": {
-      "teamId": 198,
-      "teamName": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "teamId": 9,
+      "teamName": "FC Schalke 04",
+      "shortName": "S04",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q32494"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:33:17.147",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83324,
+    "matchDateTime": "2027-01-31T15:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-01-31T14:30:00Z",
+    "group": {
+      "groupName": "19. Spieltag",
+      "groupOrderID": 19,
+      "groupID": 50651
+    },
+    "team1": {
+      "teamId": 80,
+      "teamName": "1. FC Union Berlin",
+      "shortName": "Union Berlin",
+      "teamIconUrl": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q141971"
+    },
+    "team2": {
+      "teamId": 6,
+      "teamName": "Bayer 04 Leverkusen",
+      "shortName": "Leverkusen",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q104761"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:33:39.683",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83319,
+    "matchDateTime": "2027-01-31T17:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-01-31T16:30:00Z",
+    "group": {
+      "groupName": "19. Spieltag",
+      "groupOrderID": 19,
+      "groupID": 50651
+    },
+    "team1": {
+      "teamId": 7,
+      "teamName": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q41420"
+    },
+    "team2": {
+      "teamId": 175,
+      "teamName": "TSG Hoffenheim",
+      "shortName": "Hoffenheim",
+      "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
       "teamGroupName": null,
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-07-03T08:47:19.053",
+    "lastUpdateDateTime": "2026-12-19T17:33:52.907",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83325,
+    "matchDateTime": "2027-01-31T19:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-01-31T18:30:00Z",
+    "group": {
+      "groupName": "19. Spieltag",
+      "groupOrderID": 19,
+      "groupID": 50651
+    },
+    "team1": {
+      "teamId": 65,
+      "teamName": "1. FC Köln",
+      "shortName": "Köln",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q104770"
+    },
+    "team2": {
+      "teamId": 16,
+      "teamName": "VfB Stuttgart",
+      "shortName": "Stuttgart",
+      "teamIconUrl": "https://i.imgur.com/v0tkpNx.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q4512"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:34:08.137",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83333,
+    "matchDateTime": "2027-02-05T20:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-05T19:30:00Z",
+    "group": {
+      "groupName": "20. Spieltag",
+      "groupOrderID": 20,
+      "groupID": 50652
+    },
+    "team1": {
+      "teamId": 134,
+      "teamName": "SV Werder Bremen",
+      "shortName": "Bremen",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "team2": {
+      "teamId": 65,
+      "teamName": "1. FC Köln",
+      "shortName": "Köln",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q104770"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:34:36.043",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -14975,84 +15335,6 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83332,
-    "matchDateTime": "2027-02-06T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-06T14:30:00Z",
-    "group": {
-      "groupName": "20. Spieltag",
-      "groupOrderID": 20,
-      "groupID": 50652
-    },
-    "team1": {
-      "teamId": 100,
-      "teamName": "Hamburger SV",
-      "shortName": "HSV",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q51974"
-    },
-    "team2": {
-      "teamId": 1635,
-      "teamName": "RB Leipzig",
-      "shortName": "Leipzig",
-      "teamIconUrl": "https://i.imgur.com/Rpwsjz1.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "lastUpdateDateTime": "2026-07-03T08:48:07.07",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83333,
-    "matchDateTime": "2027-02-06T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-06T14:30:00Z",
-    "group": {
-      "groupName": "20. Spieltag",
-      "groupOrderID": 20,
-      "groupID": 50652
-    },
-    "team1": {
-      "teamId": 134,
-      "teamName": "SV Werder Bremen",
-      "shortName": "Bremen",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "team2": {
-      "teamId": 65,
-      "teamName": "1. FC Köln",
-      "shortName": "Köln",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q104770"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:48:15.407",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
     "matchID": 83334,
     "matchDateTime": "2027-02-06T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
@@ -15092,14 +15374,92 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83335,
-    "matchDateTime": "2027-02-06T15:30:00",
+    "matchID": 83332,
+    "matchDateTime": "2027-02-06T18:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-06T14:30:00Z",
+    "matchDateTimeUTC": "2027-02-06T17:30:00Z",
+    "group": {
+      "groupName": "20. Spieltag",
+      "groupOrderID": 20,
+      "groupID": 50652
+    },
+    "team1": {
+      "teamId": 100,
+      "teamName": "Hamburger SV",
+      "shortName": "HSV",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q51974"
+    },
+    "team2": {
+      "teamId": 1635,
+      "teamName": "RB Leipzig",
+      "shortName": "Leipzig",
+      "teamIconUrl": "https://i.imgur.com/Rpwsjz1.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "lastUpdateDateTime": "2026-12-19T17:34:58.167",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83327,
+    "matchDateTime": "2027-02-07T15:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-07T14:30:00Z",
+    "group": {
+      "groupName": "20. Spieltag",
+      "groupOrderID": 20,
+      "groupID": 50652
+    },
+    "team1": {
+      "teamId": 40,
+      "teamName": "FC Bayern München",
+      "shortName": "Bayern",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q15789"
+    },
+    "team2": {
+      "teamId": 198,
+      "teamName": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "lastUpdateDateTime": "2026-12-19T17:35:13.15",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83335,
+    "matchDateTime": "2027-02-07T17:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-07T16:30:00Z",
     "group": {
       "groupName": "20. Spieltag",
       "groupOrderID": 20,
@@ -15123,7 +15483,46 @@
       "tla": null,
       "wikidataId": "Q41420"
     },
-    "lastUpdateDateTime": "2026-07-03T08:48:31.287",
+    "lastUpdateDateTime": "2026-12-19T17:35:31.94",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83344,
+    "matchDateTime": "2027-02-12T20:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-12T19:30:00Z",
+    "group": {
+      "groupName": "21. Spieltag",
+      "groupOrderID": 21,
+      "groupID": 50653
+    },
+    "team1": {
+      "teamId": 198,
+      "teamName": "SV 07 Elversberg",
+      "shortName": "Elversberg",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "team2": {
+      "teamId": 9,
+      "teamName": "FC Schalke 04",
+      "shortName": "S04",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q32494"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:36:11.46",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -15248,84 +15647,6 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83339,
-    "matchDateTime": "2027-02-13T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-13T14:30:00Z",
-    "group": {
-      "groupName": "21. Spieltag",
-      "groupOrderID": 21,
-      "groupID": 50653
-    },
-    "team1": {
-      "teamId": 112,
-      "teamName": "SC Freiburg",
-      "shortName": "Freiburg",
-      "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q106394"
-    },
-    "team2": {
-      "teamId": 91,
-      "teamName": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q38245"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:49:34.27",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83340,
-    "matchDateTime": "2027-02-13T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-13T14:30:00Z",
-    "group": {
-      "groupName": "21. Spieltag",
-      "groupOrderID": 21,
-      "groupID": 50653
-    },
-    "team1": {
-      "teamId": 95,
-      "teamName": "FC Augsburg",
-      "shortName": "Augsburg",
-      "teamIconUrl": "https://i.imgur.com/sdE62e2.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q15755"
-    },
-    "team2": {
-      "teamId": 134,
-      "teamName": "SV Werder Bremen",
-      "shortName": "Bremen",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "lastUpdateDateTime": "2026-07-03T08:49:43.917",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
     "matchID": 83341,
     "matchDateTime": "2027-02-13T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
@@ -15405,13 +15726,13 @@
   },
   {
     "matchID": 83343,
-    "matchDateTime": "2027-02-13T15:30:00",
+    "matchDateTime": "2027-02-13T18:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-13T14:30:00Z",
+    "matchDateTimeUTC": "2027-02-13T17:30:00Z",
     "group": {
       "groupName": "21. Spieltag",
       "groupOrderID": 21,
@@ -15435,7 +15756,7 @@
       "tla": null,
       "wikidataId": "Q51974"
     },
-    "lastUpdateDateTime": "2026-07-03T08:50:11.103",
+    "lastUpdateDateTime": "2026-12-19T17:36:23.983",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -15443,29 +15764,98 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83344,
-    "matchDateTime": "2027-02-13T15:30:00",
+    "matchID": 83340,
+    "matchDateTime": "2027-02-14T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
     "leagueId": 4937,
     "leagueName": "1. Fußball-Bundesliga 2026/2027",
     "leagueSeason": 2026,
     "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-13T14:30:00Z",
+    "matchDateTimeUTC": "2027-02-14T14:30:00Z",
     "group": {
       "groupName": "21. Spieltag",
       "groupOrderID": 21,
       "groupID": 50653
     },
     "team1": {
-      "teamId": 198,
-      "teamName": "SV 07 Elversberg",
-      "shortName": "Elversberg",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/SV_Elversberg_Logo.svg/500px-SV_Elversberg_Logo.svg.png",
+      "teamId": 95,
+      "teamName": "FC Augsburg",
+      "shortName": "Augsburg",
+      "teamIconUrl": "https://i.imgur.com/sdE62e2.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q15755"
+    },
+    "team2": {
+      "teamId": 134,
+      "teamName": "SV Werder Bremen",
+      "shortName": "Bremen",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
       "teamGroupName": null,
       "tla": null,
       "wikidataId": null
     },
+    "lastUpdateDateTime": "2026-12-19T17:36:33.147",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83339,
+    "matchDateTime": "2027-02-14T17:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-14T16:30:00Z",
+    "group": {
+      "groupName": "21. Spieltag",
+      "groupOrderID": 21,
+      "groupID": 50653
+    },
+    "team1": {
+      "teamId": 112,
+      "teamName": "SC Freiburg",
+      "shortName": "Freiburg",
+      "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q106394"
+    },
     "team2": {
+      "teamId": 91,
+      "teamName": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q38245"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:36:48.477",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83352,
+    "matchDateTime": "2027-02-19T20:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-19T19:30:00Z",
+    "group": {
+      "groupName": "22. Spieltag",
+      "groupOrderID": 22,
+      "groupID": 50654
+    },
+    "team1": {
       "teamId": 9,
       "teamName": "FC Schalke 04",
       "shortName": "S04",
@@ -15474,7 +15864,16 @@
       "tla": null,
       "wikidataId": "Q32494"
     },
-    "lastUpdateDateTime": "2026-07-03T08:50:18.223",
+    "team2": {
+      "teamId": 112,
+      "teamName": "SC Freiburg",
+      "shortName": "Freiburg",
+      "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q106394"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:37:14.533",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
@@ -15560,162 +15959,6 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83347,
-    "matchDateTime": "2027-02-20T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-20T14:30:00Z",
-    "group": {
-      "groupName": "22. Spieltag",
-      "groupOrderID": 22,
-      "groupID": 50654
-    },
-    "team1": {
-      "teamId": 6,
-      "teamName": "Bayer 04 Leverkusen",
-      "shortName": "Leverkusen",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q104761"
-    },
-    "team2": {
-      "teamId": 81,
-      "teamName": "1. FSV Mainz 05",
-      "shortName": "Mainz",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q105254"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:51:21.75",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83348,
-    "matchDateTime": "2027-02-20T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-20T14:30:00Z",
-    "group": {
-      "groupName": "22. Spieltag",
-      "groupOrderID": 22,
-      "groupID": 50654
-    },
-    "team1": {
-      "teamId": 91,
-      "teamName": "Eintracht Frankfurt",
-      "shortName": "Frankfurt",
-      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q38245"
-    },
-    "team2": {
-      "teamId": 1635,
-      "teamName": "RB Leipzig",
-      "shortName": "Leipzig",
-      "teamIconUrl": "https://i.imgur.com/Rpwsjz1.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "lastUpdateDateTime": "2026-07-03T08:51:28.95",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83349,
-    "matchDateTime": "2027-02-20T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-20T14:30:00Z",
-    "group": {
-      "groupName": "22. Spieltag",
-      "groupOrderID": 22,
-      "groupID": 50654
-    },
-    "team1": {
-      "teamId": 87,
-      "teamName": "Borussia Mönchengladbach",
-      "shortName": "Gladbach",
-      "teamIconUrl": "https://i.imgur.com/KSIk0Eu.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "team2": {
-      "teamId": 65,
-      "teamName": "1. FC Köln",
-      "shortName": "Köln",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q104770"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:51:37.753",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
-    "matchID": 83350,
-    "matchDateTime": "2027-02-20T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-20T14:30:00Z",
-    "group": {
-      "groupName": "22. Spieltag",
-      "groupOrderID": 22,
-      "groupID": 50654
-    },
-    "team1": {
-      "teamId": 100,
-      "teamName": "Hamburger SV",
-      "shortName": "HSV",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q51974"
-    },
-    "team2": {
-      "teamId": 175,
-      "teamName": "TSG Hoffenheim",
-      "shortName": "Hoffenheim",
-      "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": null
-    },
-    "lastUpdateDateTime": "2026-07-03T08:51:46.61",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
     "matchID": 83351,
     "matchDateTime": "2027-02-20T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
@@ -15755,45 +15998,6 @@
     "numberOfViewers": null
   },
   {
-    "matchID": 83352,
-    "matchDateTime": "2027-02-20T15:30:00",
-    "timeZoneID": "W. Europe Standard Time",
-    "leagueId": 4937,
-    "leagueName": "1. Fußball-Bundesliga 2026/2027",
-    "leagueSeason": 2026,
-    "leagueShortcut": "bl1",
-    "matchDateTimeUTC": "2027-02-20T14:30:00Z",
-    "group": {
-      "groupName": "22. Spieltag",
-      "groupOrderID": 22,
-      "groupID": 50654
-    },
-    "team1": {
-      "teamId": 9,
-      "teamName": "FC Schalke 04",
-      "shortName": "S04",
-      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/FC_Schalke_04_Logo.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q32494"
-    },
-    "team2": {
-      "teamId": 112,
-      "teamName": "SC Freiburg",
-      "shortName": "Freiburg",
-      "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
-      "teamGroupName": null,
-      "tla": null,
-      "wikidataId": "Q106394"
-    },
-    "lastUpdateDateTime": "2026-07-03T08:52:05.95",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
-    "location": null,
-    "numberOfViewers": null
-  },
-  {
     "matchID": 83353,
     "matchDateTime": "2027-02-20T15:30:00",
     "timeZoneID": "W. Europe Standard Time",
@@ -15826,6 +16030,162 @@
       "wikidataId": "Q141971"
     },
     "lastUpdateDateTime": "2026-07-03T08:52:12.003",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83348,
+    "matchDateTime": "2027-02-20T18:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-20T17:30:00Z",
+    "group": {
+      "groupName": "22. Spieltag",
+      "groupOrderID": 22,
+      "groupID": 50654
+    },
+    "team1": {
+      "teamId": 91,
+      "teamName": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "teamIconUrl": "https://i.imgur.com/X8NFkOb.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q38245"
+    },
+    "team2": {
+      "teamId": 1635,
+      "teamName": "RB Leipzig",
+      "shortName": "Leipzig",
+      "teamIconUrl": "https://i.imgur.com/Rpwsjz1.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "lastUpdateDateTime": "2026-12-19T17:37:29.523",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83349,
+    "matchDateTime": "2027-02-21T15:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-21T14:30:00Z",
+    "group": {
+      "groupName": "22. Spieltag",
+      "groupOrderID": 22,
+      "groupID": 50654
+    },
+    "team1": {
+      "teamId": 87,
+      "teamName": "Borussia Mönchengladbach",
+      "shortName": "Gladbach",
+      "teamIconUrl": "https://i.imgur.com/KSIk0Eu.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "team2": {
+      "teamId": 65,
+      "teamName": "1. FC Köln",
+      "shortName": "Köln",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/1._FC_Koeln_Logo_2014%E2%80%93.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q104770"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:37:38.99",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83350,
+    "matchDateTime": "2027-02-21T17:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-21T16:30:00Z",
+    "group": {
+      "groupName": "22. Spieltag",
+      "groupOrderID": 22,
+      "groupID": 50654
+    },
+    "team1": {
+      "teamId": 100,
+      "teamName": "Hamburger SV",
+      "shortName": "HSV",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Hamburger_SV_logo.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q51974"
+    },
+    "team2": {
+      "teamId": 175,
+      "teamName": "TSG Hoffenheim",
+      "shortName": "Hoffenheim",
+      "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": null
+    },
+    "lastUpdateDateTime": "2026-12-19T17:37:49.967",
+    "matchIsFinished": false,
+    "matchResults": [],
+    "goals": [],
+    "location": null,
+    "numberOfViewers": null
+  },
+  {
+    "matchID": 83347,
+    "matchDateTime": "2027-02-21T19:30:00",
+    "timeZoneID": "W. Europe Standard Time",
+    "leagueId": 4937,
+    "leagueName": "1. Fußball-Bundesliga 2026/2027",
+    "leagueSeason": 2026,
+    "leagueShortcut": "bl1",
+    "matchDateTimeUTC": "2027-02-21T18:30:00Z",
+    "group": {
+      "groupName": "22. Spieltag",
+      "groupOrderID": 22,
+      "groupID": 50654
+    },
+    "team1": {
+      "teamId": 6,
+      "teamName": "Bayer 04 Leverkusen",
+      "shortName": "Leverkusen",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q104761"
+    },
+    "team2": {
+      "teamId": 81,
+      "teamName": "1. FSV Mainz 05",
+      "shortName": "Mainz",
+      "teamIconUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Logo_Mainz_05.svg",
+      "teamGroupName": null,
+      "tla": null,
+      "wikidataId": "Q105254"
+    },
+    "lastUpdateDateTime": "2026-12-19T17:38:06.927",
     "matchIsFinished": false,
     "matchResults": [],
     "goals": [],
