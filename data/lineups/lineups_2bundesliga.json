@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-19T11:15:02Z",
+  "lastUpdated": "2026-12-19T11:30:02Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8331,11 +8331,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Rafael Pinto Pedrosa",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Paul Scholl",
+          "name": "Deniz Emre Ofli",
           "position": "Abwehr"
         },
         {
@@ -8343,19 +8339,23 @@
           "position": "Abwehr"
         },
         {
-          "name": "Deniz Ofli",
+          "name": "Paul Scholl",
           "position": "Abwehr"
         },
         {
-          "name": "Danyal Zor",
-          "position": "Mittelfeld"
+          "name": "Rafael Pinto Pedrosa",
+          "position": "Abwehr"
         },
         {
           "name": "Santeri Vaananen",
           "position": "Mittelfeld"
         },
         {
-          "name": "Kevin Wiethaup",
+          "name": "Danyal Zor",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Viktor Bergh",
           "position": "Mittelfeld"
         },
         {
@@ -8363,7 +8363,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Viktor Bergh",
+          "name": "Kevin Wiethaup",
           "position": "Mittelfeld"
         },
         {
@@ -8377,11 +8377,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Jonas Sterner",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Nicolai Rapp",
+          "name": "Simon Straudi",
           "position": "Abwehr"
         },
         {
@@ -8389,23 +8385,19 @@
           "position": "Abwehr"
         },
         {
-          "name": "Simon Straudi",
+          "name": "Nicolai Rapp",
           "position": "Abwehr"
         },
         {
-          "name": "Robert Wagner",
-          "position": "Mittelfeld"
+          "name": "Jonas Sterner",
+          "position": "Abwehr"
         },
         {
           "name": "Tobias Raschl",
           "position": "Mittelfeld"
         },
         {
-          "name": "Patrice Covic",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Niklas Hauptmann",
+          "name": "Robert Wagner",
           "position": "Mittelfeld"
         },
         {
@@ -8413,7 +8405,114 @@
           "position": "Mittelfeld"
         },
         {
+          "name": "Niklas Hauptmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Patrice Covic",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Vincent Vermeij",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "VfL Wolfsburg",
+      "awayTeam": "DSC Arminia Bielefeld",
+      "dateTime": "2026-12-19T12:00:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Timon Wellenreuther",
+          "position": "Torwart"
+        },
+        {
+          "name": "Aaron Zehnter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Cleiton Santana dos Santos",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hauke Wahl",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kilian Fischer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vinicius Souza",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bence Dardai",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alessio Besio",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Muhammed Damar",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabian Reese",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fraser Hornby",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Jonas Thomas Kersken",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maximilian Grosser",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Stefano Russo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maximilian Bauer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Arne Sicker",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marius Wörl",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Leon Jensen",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Henri Koudossou",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jannik Rochelt",
+          "position": "Angriff"
+        },
+        {
+          "name": "Joel Grodowski",
+          "position": "Angriff"
+        },
+        {
+          "name": "Monju Momuluh",
           "position": "Angriff"
         }
       ]
