@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-19T16:15:34Z",
+  "lastUpdated": "2026-12-19T16:30:34Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -8525,19 +8525,15 @@
       "phase": "14. Spieltag",
       "homeLineup": [
         {
+          "name": "Neil El Aynaoui",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Maarten Vandevoordt",
           "position": "Torwart"
         },
         {
-          "name": "Ridle Baku",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Willi Orbán",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Abdoul Kone",
+          "name": "Benjamin Henrichs",
           "position": "Abwehr"
         },
         {
@@ -8545,49 +8541,37 @@
           "position": "Abwehr"
         },
         {
+          "name": "Brajan Gruda",
+          "position": "Angriff"
+        },
+        {
+          "name": "Antonio Nusa",
+          "position": "Angriff"
+        },
+        {
           "name": "Ezechiel Banzuzi",
           "position": "Mittelfeld"
         },
         {
-          "name": "Neil El Aynaoui",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Brajan Gruda",
-          "position": "Mittelfeld"
-        },
-        {
           "name": "Christopher Nkunku",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Antonio Nusa",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Romulo",
           "position": "Angriff"
+        },
+        {
+          "name": "Christoph Baumgartner",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Willi Orbán",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Castello Lukeba",
+          "position": "Abwehr"
         }
       ],
       "awayLineup": [
         {
-          "name": "Alexander Meyer",
-          "position": "Torwart"
-        },
-        {
-          "name": "Kouakou Joane Gadou",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Nico Schlotterbeck",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Ramy Bensebaini",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Julian Ryerson",
+          "name": "Joey Veerman",
           "position": "Mittelfeld"
         },
         {
@@ -8595,24 +8579,40 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Joey Veerman",
-          "position": "Mittelfeld"
+          "name": "Serhou Guirassy",
+          "position": "Angriff"
         },
         {
           "name": "Maximilian Beier",
           "position": "Mittelfeld"
         },
         {
-          "name": "Konstantinos Karetsas",
-          "position": "Mittelfeld"
-        },
-        {
           "name": "Fábio Silva",
+          "position": "Angriff"
+        },
+        {
+          "name": "Waldemar Anton",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Julian Ryerson",
           "position": "Mittelfeld"
         },
         {
-          "name": "Serhou Guirassy",
-          "position": "Angriff"
+          "name": "Kouakou Joane Gadou",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Alexander Meyer",
+          "position": "Torwart"
+        },
+        {
+          "name": "Nico Schlotterbeck",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Carney Chukwuemeka",
+          "position": "Mittelfeld"
         }
       ]
     }
