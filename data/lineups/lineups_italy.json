@@ -1,7 +1,7 @@
 {
   "league": "italy",
   "season": "2027",
-  "lastUpdated": "2026-12-20T13:30:04Z",
+  "lastUpdated": "2026-12-20T13:45:04Z",
   "lineups": [
     {
       "homeTeam": "Genoa",
@@ -10608,15 +10608,35 @@
           "position": "Torwart"
         },
         {
+          "name": "Juan Jesus",
+          "position": "Abwehr"
+        },
+        {
           "name": "Matías Moreno",
           "position": "Abwehr"
         },
         {
-          "name": "Antoine Hainaut",
-          "position": "Mittelfeld"
+          "name": "Redouane Halhal",
+          "position": "Abwehr"
         },
         {
           "name": "Ridgeciano Haps",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Gianluca Busio",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matteo Dagasso",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Toma Bašić",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Antoine Hainaut",
           "position": "Mittelfeld"
         },
         {
@@ -10626,47 +10646,31 @@
         {
           "name": "Antonio Fernandez",
           "position": "Angriff"
-        },
-        {
-          "name": "Toma Bašić",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Redouane Halhal",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Juan Jesus",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Matteo Dagasso",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Gianluca Busio",
-          "position": "Mittelfeld"
         }
       ],
       "awayLineup": [
         {
-          "name": "Gustavo Varela",
-          "position": "Angriff"
-        },
-        {
           "name": "Demba Thiam",
           "position": "Torwart"
-        },
-        {
-          "name": "Eddy Kouadio",
-          "position": "Abwehr"
         },
         {
           "name": "Andrea Carboni",
           "position": "Abwehr"
         },
         {
-          "name": "Idrissa Toure",
+          "name": "Jan Ziolkowski",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eddy Kouadio",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ricardo Luís Chaby Mangas",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matteo Pessina",
           "position": "Mittelfeld"
         },
         {
@@ -10678,20 +10682,16 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Ricardo Mangas",
+          "name": "Idrissa Toure",
           "position": "Mittelfeld"
-        },
-        {
-          "name": "Matteo Pessina",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Jan Ziolkowski",
-          "position": "Abwehr"
         },
         {
           "name": "Jay Robinson",
           "position": "Mittelfeld"
+        },
+        {
+          "name": "Gustavo Varela",
+          "position": "Angriff"
         }
       ]
     }
