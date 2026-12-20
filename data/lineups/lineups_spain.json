@@ -1,7 +1,7 @@
 {
   "league": "spain",
   "season": "2027",
-  "lastUpdated": "2026-12-20T18:46:14Z",
+  "lastUpdated": "2026-12-20T19:01:13Z",
   "lineups": [
     {
       "homeTeam": "Malaga",
@@ -10097,6 +10097,105 @@
         },
         {
           "name": "Petar Ratkov",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Deportivo A Coruna",
+      "awayTeam": "Real Madrid",
+      "dateTime": "2026-12-20T20:00:00Z",
+      "matchday": 17,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Leo Román",
+          "position": "Torwart"
+        },
+        {
+          "name": "Giacomo Quagliata",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Miguel Loureiro Ameijenda",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lucas Noubi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adrià Altimira",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mario Carreno",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Diego Villares Yanez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lorenzo Amatucci",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "David Mella Boullon",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bil Nsongo",
+          "position": "Angriff"
+        },
+        {
+          "name": "Pierre-Emerick Aubameyang",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Thibaut Courtois",
+          "position": "Torwart"
+        },
+        {
+          "name": "Marc Cucurella",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Antonio Rüdiger",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ibrahima Konaté",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Federico Valverde",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Eduardo Camavinga",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Aurélien Tchouaméni",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yan Diomande",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jude Bellingham",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Arda Güler",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kylian Mbappé",
           "position": "Angriff"
         }
       ]
