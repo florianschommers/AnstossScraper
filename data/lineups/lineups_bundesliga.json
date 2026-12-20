@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-19T22:53:02Z",
+  "lastUpdated": "2026-12-20T13:30:01Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -8612,6 +8612,105 @@
         },
         {
           "name": "Serhou Guirassy",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SC Freiburg",
+      "awayTeam": "VfB Stuttgart",
+      "dateTime": "2026-12-20T14:30:00Z",
+      "matchday": 14,
+      "phase": "14. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Mio Backhaus",
+          "position": "Torwart"
+        },
+        {
+          "name": "Philipp Treu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Philipp Lienhart",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matthias Ginter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lukas Kubler",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Yannick Engelhardt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maximilian Eggestein",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Vincenzo Grifo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yuito Suzuki",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jan-Niklas Beste",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lucas Holer",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Dennis Seimen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Maximilian Mittelstädt",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luca Jaquez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Finn Jeltsch",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lorenz Assignon",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Angelo Stiller",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Atakan Karazor",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Chris Führich",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bilal El Khannous",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tiago Tomas",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ermedin Demirović",
           "position": "Angriff"
         }
       ]
