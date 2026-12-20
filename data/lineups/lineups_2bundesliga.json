@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-20T11:45:01Z",
+  "lastUpdated": "2026-12-20T12:00:01Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8628,7 +8628,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Patric Pfeiffer",
+          "name": "Raoul Petretta",
           "position": "Abwehr"
         },
         {
@@ -8636,11 +8636,19 @@
           "position": "Abwehr"
         },
         {
-          "name": "Raoul Petretta",
+          "name": "Patric Pfeiffer",
           "position": "Abwehr"
         },
         {
-          "name": "Matthias Bader",
+          "name": "Merveille Papela",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noah Weisshaupt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lars Kehl",
           "position": "Mittelfeld"
         },
         {
@@ -8648,23 +8656,15 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Merveille Papela",
+          "name": "Matthias Bader",
           "position": "Mittelfeld"
-        },
-        {
-          "name": "Noah Weisshaupt",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Marco Richter",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Lars Kehl",
-          "position": "Angriff"
         },
         {
           "name": "Milan Smit",
+          "position": "Angriff"
+        },
+        {
+          "name": "Marco Richter",
           "position": "Angriff"
         }
       ],
@@ -8674,11 +8674,7 @@
           "position": "Torwart"
         },
         {
-          "name": "Jannik Dehm",
-          "position": "Abwehr"
-        },
-        {
-          "name": "Jannis Heuer",
+          "name": "Gian-Luca Itter",
           "position": "Abwehr"
         },
         {
@@ -8686,7 +8682,11 @@
           "position": "Abwehr"
         },
         {
-          "name": "Gian-Luca Itter",
+          "name": "Jannis Heuer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jannik Dehm",
           "position": "Abwehr"
         },
         {
@@ -8694,15 +8694,7 @@
           "position": "Mittelfeld"
         },
         {
-          "name": "Felix Klaus",
-          "position": "Mittelfeld"
-        },
-        {
           "name": "Faton Ademi",
-          "position": "Mittelfeld"
-        },
-        {
-          "name": "Dennis Srbeny",
           "position": "Mittelfeld"
         },
         {
@@ -8710,7 +8702,114 @@
           "position": "Mittelfeld"
         },
         {
+          "name": "Dennis Srbeny",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Felix Klaus",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Omar Sillah",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Hannover 96",
+      "awayTeam": "1. FC Kaiserslautern",
+      "dateTime": "2026-12-20T12:30:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Leo Weinkauf",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jean Hugonet",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Boris Tomiak",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Virgil Ghita",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noah Engelbreth",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maurice Neubauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hayate Matsuda",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Waniss Taibi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mustapha Bundu",
+          "position": "Angriff"
+        },
+        {
+          "name": "Stefán Teitur Thórdarson",
+          "position": "Angriff"
+        },
+        {
+          "name": "Marcel Hartel",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Julian Krahl",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jacob Rasmussen",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Maxwell Gyamfi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jan Elvedi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Mika Haas",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Semih Sahin",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Fabian Kunze",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Paul Joly",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mario Sauer",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Thierry Tazemeta",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Erencan Yardımcı",
           "position": "Angriff"
         }
       ]
