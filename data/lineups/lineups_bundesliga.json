@@ -1,7 +1,7 @@
 {
   "league": "bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-20T17:30:36Z",
+  "lastUpdated": "2026-12-20T17:45:36Z",
   "lineups": [
     {
       "homeTeam": "Borussia Dortmund",
@@ -8773,10 +8773,6 @@
           "position": "Torwart"
         },
         {
-          "name": "Mats Rots",
-          "position": "Abwehr"
-        },
-        {
           "name": "Koki Machida",
           "position": "Abwehr"
         },
@@ -8793,15 +8789,19 @@
           "position": "Mittelfeld"
         },
         {
+          "name": "Patrick Wimmer",
+          "position": "Mittelfeld"
+        },
+        {
           "name": "Adam Daghim",
           "position": "Mittelfeld"
         },
         {
-          "name": "Bambase Conte",
+          "name": "Mats Rots",
           "position": "Mittelfeld"
         },
         {
-          "name": "Patrick Wimmer",
+          "name": "Bambase Conte",
           "position": "Mittelfeld"
         },
         {
@@ -8810,6 +8810,105 @@
         },
         {
           "name": "Adam Hložek",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "FC Schalke 04",
+      "awayTeam": "Borussia Mönchengladbach",
+      "dateTime": "2026-12-20T18:30:00Z",
+      "matchday": 14,
+      "phase": "14. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Loris Karius",
+          "position": "Torwart"
+        },
+        {
+          "name": "Soufiane El-Faouzi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mertcan Ayhan",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nikola Katić",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Hasan Kurucay",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Adrian Gantenbein",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Hwang Hee-chan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dejan Ljubicic",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kenan Karaman",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Moussa Sylla",
+          "position": "Angriff"
+        },
+        {
+          "name": "Satoshi Tanaka",
+          "position": "Mittelfeld"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Daniel Batz",
+          "position": "Torwart"
+        },
+        {
+          "name": "Kevin Diks",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kou Itakura",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Fabio Chiarodia",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Joe Scally",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Zento Uno",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Florian Neuhaus",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jens Castrop",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Franck Honorat",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Wael Mohya",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tim Kleindienst",
           "position": "Angriff"
         }
       ]
