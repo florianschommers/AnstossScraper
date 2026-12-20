@@ -1,7 +1,7 @@
 {
   "league": "2bundesliga",
   "season": "2027",
-  "lastUpdated": "2026-12-19T22:53:02Z",
+  "lastUpdated": "2026-12-20T11:45:01Z",
   "lineups": [
     {
       "homeTeam": "1. FC Heidenheim 1846",
@@ -8612,6 +8612,105 @@
         },
         {
           "name": "Emmanuel Iyoha",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "SV Darmstadt 98",
+      "awayTeam": "SpVgg Greuther Fürth",
+      "dateTime": "2026-12-20T12:30:00Z",
+      "matchday": 16,
+      "phase": "16. Spieltag",
+      "homeLineup": [
+        {
+          "name": "Marcel Schuhen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Patric Pfeiffer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Aleksandar Vukotic",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Raoul Petretta",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Matthias Bader",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kai Klefisch",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Merveille Papela",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Noah Weisshaupt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marco Richter",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Lars Kehl",
+          "position": "Angriff"
+        },
+        {
+          "name": "Milan Smit",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Florian Hellstern",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jannik Dehm",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jannis Heuer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Krisztian Keresztes",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Gian-Luca Itter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Paul Will",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Felix Klaus",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Faton Ademi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dennis Srbeny",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ole Pohlmann",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Omar Sillah",
           "position": "Angriff"
         }
       ]
