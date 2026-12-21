@@ -14193,10 +14193,97 @@
       "tla": null,
       "wikidataId": "Q154053"
     },
-    "lastUpdateDateTime": "2026-07-03T15:50:34.553",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T15:28:59.513",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133107,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133108,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 2,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156229,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 21,
+        "goalGetterID": 19199,
+        "goalGetterName": "K. Ehlers",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156235,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 43,
+        "goalGetterID": 23559,
+        "goalGetterName": "P. Hennrich",
+        "scoringTeamId": 199,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156237,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 59,
+        "goalGetterID": 19780,
+        "goalGetterName": "J. Schöppner",
+        "scoringTeamId": 199,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156239,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 63,
+        "goalGetterID": 19169,
+        "goalGetterName": "Marcel Costly",
+        "scoringTeamId": 199,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156247,
+        "scoreTeam1": 3,
+        "scoreTeam2": 2,
+        "matchMinute": 92,
+        "goalGetterID": 28697,
+        "goalGetterName": "Marvin Awuah",
+        "scoringTeamId": 74,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -14232,10 +14319,84 @@
       "tla": null,
       "wikidataId": "Q8466"
     },
-    "lastUpdateDateTime": "2026-07-03T15:50:43.37",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T15:39:51.157",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133109,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133110,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 3,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156226,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 11,
+        "goalGetterID": 20774,
+        "goalGetterName": "M. Neubauer",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156231,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 31,
+        "goalGetterID": 27361,
+        "goalGetterName": "Mário Sauer",
+        "scoringTeamId": 76,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156236,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 58,
+        "goalGetterID": 19194,
+        "goalGetterName": "M. Hartel",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      },
+      {
+        "goalID": 156246,
+        "scoreTeam1": 3,
+        "scoreTeam2": 1,
+        "matchMinute": 81,
+        "goalGetterID": 23939,
+        "goalGetterName": "Husseyn Chakroun",
+        "scoringTeamId": 55,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
@@ -14271,10 +14432,58 @@
       "tla": null,
       "wikidataId": "Q153539"
     },
-    "lastUpdateDateTime": "2026-07-03T15:50:52.75",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T15:22:53.38",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133111,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133112,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 0,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156225,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 8,
+        "goalGetterID": 18296,
+        "goalGetterName": "Marco Richter",
+        "scoringTeamId": 118,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156228,
+        "scoreTeam1": 2,
+        "scoreTeam2": 0,
+        "matchMinute": 14,
+        "goalGetterID": 27234,
+        "goalGetterName": "Milan Smit",
+        "scoringTeamId": 118,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
