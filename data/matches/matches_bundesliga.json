@@ -13299,12 +13299,73 @@
       "tla": null,
       "wikidataId": "Q4512"
     },
-    "lastUpdateDateTime": "2026-11-05T13:18:12.98",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T18:13:43.953",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133128,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133129,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156248,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 16,
+        "goalGetterID": 24246,
+        "goalGetterName": "Y. Suzuki",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156261,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 48,
+        "goalGetterID": 24990,
+        "goalGetterName": "M. Mittelstädt",
+        "scoringTeamId": 16,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": ""
+      },
+      {
+        "goalID": 156268,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 94,
+        "goalGetterID": 27726,
+        "goalGetterName": "K. Goto",
+        "scoringTeamId": 112,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
-    "numberOfViewers": null
+    "numberOfViewers": 34700
   },
   {
     "matchID": 83279,
@@ -13338,12 +13399,112 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-05T13:18:31.183",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T20:23:03.727",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133145,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 0,
+        "pointsTeam2": 3,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133146,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 1,
+        "pointsTeam2": 5,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156270,
+        "scoreTeam1": 0,
+        "scoreTeam2": 1,
+        "matchMinute": 6,
+        "goalGetterID": 23997,
+        "goalGetterName": "A. Daghim",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": ""
+      },
+      {
+        "goalID": 156277,
+        "scoreTeam1": 0,
+        "scoreTeam2": 2,
+        "matchMinute": 14,
+        "goalGetterID": 23151,
+        "goalGetterName": "A. Hložek",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156280,
+        "scoreTeam1": 0,
+        "scoreTeam2": 3,
+        "matchMinute": 43,
+        "goalGetterID": 23997,
+        "goalGetterName": "A. Daghim",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156289,
+        "scoreTeam1": 0,
+        "scoreTeam2": 4,
+        "matchMinute": 64,
+        "goalGetterID": 23861,
+        "goalGetterName": "Vladimir Coufal",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156292,
+        "scoreTeam1": 1,
+        "scoreTeam2": 4,
+        "matchMinute": 79,
+        "goalGetterID": 18299,
+        "goalGetterName": "T. Skarke",
+        "scoringTeamId": 80,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156294,
+        "scoreTeam1": 1,
+        "scoreTeam2": 5,
+        "matchMinute": 90,
+        "goalGetterID": 23970,
+        "goalGetterName": "V. Lässig",
+        "scoringTeamId": 175,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      }
+    ],
     "location": null,
-    "numberOfViewers": null
+    "numberOfViewers": 21547
   },
   {
     "matchID": 83280,
@@ -13377,10 +13538,71 @@
       "tla": null,
       "wikidataId": null
     },
-    "lastUpdateDateTime": "2026-11-05T13:18:38.893",
-    "matchIsFinished": false,
-    "matchResults": [],
-    "goals": [],
+    "lastUpdateDateTime": "2026-12-20T21:40:33.16",
+    "matchIsFinished": true,
+    "matchResults": [
+      {
+        "resultID": 133154,
+        "resultName": "Halbzeit",
+        "pointsTeam1": 1,
+        "pointsTeam2": 0,
+        "resultOrderID": 1,
+        "resultTypeID": 1,
+        "resultTypeKind": "HalfTime",
+        "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+      },
+      {
+        "resultID": 133155,
+        "resultName": "Endergebnis",
+        "pointsTeam1": 2,
+        "pointsTeam2": 1,
+        "resultOrderID": 2,
+        "resultTypeID": 2,
+        "resultTypeKind": "After90Minutes",
+        "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+      }
+    ],
+    "goals": [
+      {
+        "goalID": 156300,
+        "scoreTeam1": 1,
+        "scoreTeam2": 0,
+        "matchMinute": 30,
+        "goalGetterID": 16918,
+        "goalGetterName": "Hee-Chan Hwang",
+        "scoringTeamId": 9,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156307,
+        "scoreTeam1": 1,
+        "scoreTeam2": 1,
+        "matchMinute": 50,
+        "goalGetterID": 18551,
+        "goalGetterName": "T. Kleindienst",
+        "scoringTeamId": 87,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": false,
+        "comment": null
+      },
+      {
+        "goalID": 156310,
+        "scoreTeam1": 2,
+        "scoreTeam2": 1,
+        "matchMinute": 94,
+        "goalGetterID": 28701,
+        "goalGetterName": "Mertcan Ayhan",
+        "scoringTeamId": 9,
+        "isPenalty": false,
+        "isOwnGoal": false,
+        "isOvertime": true,
+        "comment": null
+      }
+    ],
     "location": null,
     "numberOfViewers": null
   },
