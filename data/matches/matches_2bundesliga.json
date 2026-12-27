@@ -14193,7 +14193,7 @@
       "tla": null,
       "wikidataId": "Q154053"
     },
-    "lastUpdateDateTime": "2026-12-20T15:28:59.513",
+    "lastUpdateDateTime": "2026-12-26T07:26:37.02",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -14284,8 +14284,12 @@
         "comment": null
       }
     ],
-    "location": null,
-    "numberOfViewers": null
+    "location": {
+      "locationID": 411,
+      "locationCity": "Heidenheim",
+      "locationStadium": "Voith-Arena"
+    },
+    "numberOfViewers": 14500
   },
   {
     "matchID": 83756,
@@ -14319,7 +14323,7 @@
       "tla": null,
       "wikidataId": "Q8466"
     },
-    "lastUpdateDateTime": "2026-12-20T15:39:51.157",
+    "lastUpdateDateTime": "2026-12-26T07:27:16.803",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -14397,8 +14401,12 @@
         "comment": null
       }
     ],
-    "location": null,
-    "numberOfViewers": null
+    "location": {
+      "locationID": 1821,
+      "locationCity": "Hannover",
+      "locationStadium": "Heinz-von-Heiden-Arena"
+    },
+    "numberOfViewers": 40300
   },
   {
     "matchID": 83757,
@@ -14432,7 +14440,7 @@
       "tla": null,
       "wikidataId": "Q153539"
     },
-    "lastUpdateDateTime": "2026-12-20T15:22:53.38",
+    "lastUpdateDateTime": "2026-12-26T07:27:57.923",
     "matchIsFinished": true,
     "matchResults": [
       {
@@ -14484,8 +14492,12 @@
         "comment": null
       }
     ],
-    "location": null,
-    "numberOfViewers": null
+    "location": {
+      "locationID": 948,
+      "locationCity": "Darmstadt",
+      "locationStadium": "Merck-Stadion am Böllenfalltor"
+    },
+    "numberOfViewers": 16633
   },
   {
     "matchID": 83774,
