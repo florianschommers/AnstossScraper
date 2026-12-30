@@ -1,7 +1,7 @@
 {
   "league": "england",
   "season": "2027",
-  "lastUpdated": "2026-12-29T22:53:02Z",
+  "lastUpdated": "2026-12-30T18:30:26Z",
   "lineups": [
     {
       "homeTeam": "FC Arsenal",
@@ -12176,6 +12176,501 @@
         },
         {
           "name": "Erling Haaland",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Coventry City",
+      "awayTeam": "Brentford F.C.",
+      "dateTime": "2026-12-30T19:30:00Z",
+      "matchday": 18,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Carl Rushworth",
+          "position": "Torwart"
+        },
+        {
+          "name": "Stephen Mfuni",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ethan Pinnock",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bobby Thomas",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Milan van Ewijk",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Frank Onyeka",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matt Grimes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jack Rudoni",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yann Gboho",
+          "position": "Angriff"
+        },
+        {
+          "name": "Brandon Thomas-Asante",
+          "position": "Angriff"
+        },
+        {
+          "name": "Tatsuhiro Sakamoto",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Caoimhin Kelleher",
+          "position": "Torwart"
+        },
+        {
+          "name": "Keane Lewis-Potter",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Sepp van den Berg",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kristoffer Ajer",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Michael Kayode",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Vitaly Janelt",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yehor Yarmoliuk",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kevin Schade",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Mikkel Damsgaard",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jaidon Anthony",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Igor Thiago",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Crystal Palace FC",
+      "awayTeam": "AFC Bournemouth",
+      "dateTime": "2026-12-30T19:30:00Z",
+      "matchday": 18,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Dean Henderson",
+          "position": "Torwart"
+        },
+        {
+          "name": "Jaydee Canvot",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Axel Disasi",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Chris Richards",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dwight McNeil",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Daichi Kamada",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Adam Wharton",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Anan Khalaili",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Yéremy Pino",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Darío Osorio",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jørgen Strand Larsen",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Đorđe Petrović",
+          "position": "Torwart"
+        },
+        {
+          "name": "Julio Soler",
+          "position": "Abwehr"
+        },
+        {
+          "name": "António Silva",
+          "position": "Abwehr"
+        },
+        {
+          "name": "James Hill",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lewis Cook",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ryan Christie",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tyler Adams",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Justin Kluivert",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Eli Junior Kroupi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rayan",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Evanilson",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Fulham FC",
+      "awayTeam": "FC Arsenal",
+      "dateTime": "2026-12-30T19:30:00Z",
+      "matchday": 18,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Bernd Leno",
+          "position": "Torwart"
+        },
+        {
+          "name": "Antonee Robinson",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Calvin Bassey",
+          "position": "Abwehr"
+        },
+        {
+          "name": "David Affengruber",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kenny Tete",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Shea Charles",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Sander Berge",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Alex Iwobi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Tom Cairney",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Timothy Castagne",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Rodrigo Muniz",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "David Raya",
+          "position": "Torwart"
+        },
+        {
+          "name": "Piero Hincapié",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Gabriel Magalhães",
+          "position": "Abwehr"
+        },
+        {
+          "name": "William Saliba",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jurrien Timber",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Bruno Guimarães",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Declan Rice",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Christos Tzolis",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Martin Ødegaard",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Noni Madueke",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Kai Havertz",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Manchester United FC",
+      "awayTeam": "Sunderland",
+      "dateTime": "2026-12-30T19:30:00Z",
+      "matchday": 18,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Senne Lammens",
+          "position": "Torwart"
+        },
+        {
+          "name": "Patrick Dorgu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luke Shaw",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Harry Maguire",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noussair Mazraoui",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kobbie Mainoo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Andrey Santos",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bruno Fernandes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Youri Tielemans",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bryan Mbeumo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marcus Rashford",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Robin Roefs",
+          "position": "Torwart"
+        },
+        {
+          "name": "Luke O'Nien",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kevin Danso",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nordi Mukiele",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Reinildo Mandava",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jules Ahoka",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Noah Sadiki",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Trai Hume",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Timur Tuterov",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jocelin Ta Bi",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Wilson Isidor",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Newcastle United FC",
+      "awayTeam": "Nottingham Forest",
+      "dateTime": "2026-12-30T19:30:00Z",
+      "matchday": 18,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Lukas Hornicek",
+          "position": "Torwart"
+        },
+        {
+          "name": "Lewis Hall",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Dan Burn",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Malick Thiaw",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lewis Miley",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jacob Ramsey",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Nico González",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Harvey Barnes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Joe Willock",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jacob Murphy",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Matias Fernandez-Pardo",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Matz Sels",
+          "position": "Torwart"
+        },
+        {
+          "name": "Murillo",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Nikola Milenković",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Jair Cunha",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Neco Williams",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Ibrahim Sangaré",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "James McAtee",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Luca Netz",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Morgan Gibbs-White",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Dan Ndoye",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Liam Delap",
           "position": "Angriff"
         }
       ]
