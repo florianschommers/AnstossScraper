@@ -1,7 +1,7 @@
 {
   "league": "france",
   "season": "2027",
-  "lastUpdated": "2026-12-31T02:52:02Z",
+  "lastUpdated": "2027-01-01T02:56:40Z",
   "matches": [
     {
       "matchday": 1,
@@ -1715,16 +1715,6 @@
     },
     {
       "matchday": 20,
-      "homeTeam": "Auxerre",
-      "awayTeam": "Strasbourg",
-      "dateTime": "2027-02-13T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 20,
       "homeTeam": "Brest",
       "awayTeam": "Rennes",
       "dateTime": "2027-02-13T00:00:00Z",
@@ -1755,16 +1745,6 @@
     },
     {
       "matchday": 20,
-      "homeTeam": "Lorient",
-      "awayTeam": "Le Havre",
-      "dateTime": "2027-02-13T00:00:00Z",
-      "score": null,
-      "isFinished": false,
-      "isLive": false,
-      "liveScore": null
-    },
-    {
-      "matchday": 20,
       "homeTeam": "Lyon",
       "awayTeam": "Lens",
       "dateTime": "2027-02-13T00:00:00Z",
@@ -1785,9 +1765,19 @@
     },
     {
       "matchday": 20,
-      "homeTeam": "Toulouse",
-      "awayTeam": "AS Monaco",
-      "dateTime": "2027-02-13T00:00:00Z",
+      "homeTeam": "Auxerre",
+      "awayTeam": "Strasbourg",
+      "dateTime": "2027-02-13T19:45:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 20,
+      "homeTeam": "Lorient",
+      "awayTeam": "Le Havre",
+      "dateTime": "2027-02-13T19:45:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
@@ -1797,7 +1787,17 @@
       "matchday": 20,
       "homeTeam": "Paris FC",
       "awayTeam": "Troyes",
-      "dateTime": "2027-02-13T16:00:00Z",
+      "dateTime": "2027-02-13T19:45:00Z",
+      "score": null,
+      "isFinished": false,
+      "isLive": false,
+      "liveScore": null
+    },
+    {
+      "matchday": 20,
+      "homeTeam": "Toulouse",
+      "awayTeam": "AS Monaco",
+      "dateTime": "2027-02-14T14:00:00Z",
       "score": null,
       "isFinished": false,
       "isLive": false,
