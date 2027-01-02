@@ -1,7 +1,7 @@
 {
   "league": "england",
   "season": "2027",
-  "lastUpdated": "2027-01-01T22:52:38Z",
+  "lastUpdated": "2027-01-02T11:30:02Z",
   "lineups": [
     {
       "homeTeam": "FC Arsenal",
@@ -12968,6 +12968,105 @@
         },
         {
           "name": "Brennan Johnson",
+          "position": "Angriff"
+        }
+      ]
+    },
+    {
+      "homeTeam": "Brighton & Hove Albion",
+      "awayTeam": "Manchester United FC",
+      "dateTime": "2027-01-02T12:30:00Z",
+      "matchday": 19,
+      "phase": "",
+      "homeLineup": [
+        {
+          "name": "Bart Verbruggen",
+          "position": "Torwart"
+        },
+        {
+          "name": "Olivier Boscagli",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Pascal Struijk",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Luka Vuskovic",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Ferdi Kadıoğlu",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Chema Andres",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Pascal Groß",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Maxime De Cuyper",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Jack Hinshelwood",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Diego Gomez",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Charalampos Kostoulas",
+          "position": "Angriff"
+        }
+      ],
+      "awayLineup": [
+        {
+          "name": "Senne Lammens",
+          "position": "Torwart"
+        },
+        {
+          "name": "Diogo Dalot",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Lisandro Martínez",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Harry Maguire",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Noussair Mazraoui",
+          "position": "Abwehr"
+        },
+        {
+          "name": "Kobbie Mainoo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Youri Tielemans",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Patrick Dorgu",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bruno Fernandes",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Bryan Mbeumo",
+          "position": "Mittelfeld"
+        },
+        {
+          "name": "Marcus Rashford",
           "position": "Angriff"
         }
       ]
